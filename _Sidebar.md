@@ -3,10 +3,10 @@
  * [Projects](Projects)  
 * Technologies:  
     *  Spring  
-            *  [[Spring-boot | spring-boot]] 
-            *  [[Spring Web MVC | Spring Web MVC]] 
-    *  Data  
-            *  [[Spring Data | Spring Data]]
+            *  [[Spring-boot | spring-boot]]  
+            *  [[Spring Web MVC | Spring Web MVC]]   
+    *  Data   
+            *  [[Spring Data | Spring Data]]  
             *  [[MongoDB | MongoDB]]  
             *  [[Elastic | Elastic]]  
             *  [[MySQL | MySQL]]  
