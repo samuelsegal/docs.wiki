@@ -10,7 +10,6 @@
             *  [[Elastic | Elastic]]  
             *  [[MySQL | MySQL]]  
     *  Font End  
-            *  [[Google Material Design | Google Material Design]]  
             *  [[HTML5 | HTML5]]  
     *  Mobile Dev  
             *  [[Android | Android]]  
