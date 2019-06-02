@@ -3,47 +3,47 @@
  * [Projects](Projects)
 * Technologies:
     *  Spring
-            *  [[Spring-boot | spring-boot]]
-            *  [[Spring Web MVC | Spring Web MVC]]
-    *  Data
+            *  [[Spring-boot | spring-boot]] 
+            *  [[Spring Web MVC | Spring Web MVC]] 
+    *  Data  
             *  [[Spring Data | Spring Data]]
-            *  [[MongoDB | MongoDB]]
-            *  [[Elastic | Elastic]]
-            *  [[MySQL | MySQL]]
-    *  Font End
-            *  [[Chrome | Chrome]]
-            *  [[FireFox | FireFox]]
-            *  [[Google Material Design | Google Material Design]]
-            *  [[Thymeleaf | Thymeleaf]]
-            *  [[PhoneGap | PhoneGap]]
-            *  [[HTML5 | HTML5]]
-    *  Mobile Dev
-            *  [[Android | Android]]
-    *  Security
-            *  [HDIV + Thymeleaf](http://www.hdiv.org/)
+            *  [[MongoDB | MongoDB]]  
+            *  [[Elastic | Elastic]]  
+            *  [[MySQL | MySQL]]  
+    *  Font End  
+            *  [[Chrome | Chrome]]  
+            *  [[FireFox | FireFox]]  
+            *  [[Google Material Design | Google Material Design]]  
+            *  [[Thymeleaf | Thymeleaf]]  
+            *  [[PhoneGap | PhoneGap]]  
+            *  [[HTML5 | HTML5]]  
+    *  Mobile Dev  
+            *  [[Android | Android]]  
+    *  Security  
+            *  [HDIV + Thymeleaf](http://www.hdiv.org/)  
     *  Tool's
-            * [[jvisualvm| jvisualvm]]
-***
+            * [[jvisualvm| jvisualvm]]  
+***  
 
-* Operating Systems
-    * [[Unix | Unix]]
+* Operating Systems  
+    * [[Unix | Unix]]  
 
-***
+***  
 
-* Text Editors
-    * [[Vim | Vim]]
+* Text Editors  
+    * [[Vim | Vim]]  
 
-***
+***  
 
-* IDE
-    *  [[Eclipse | Eclipse]]
+* IDE  
+    *  [[Eclipse | Eclipse]]  
 
-* Version Control   / Build Automation /Continuous Integration
-    *  [[Git | Git]]
-    *  [[Maven | Maven]]
+* Version Control   / Build Automation /Continuous Integration  
+    *  [[Git | Git]]  
+    *  [[Maven | Maven]]  
 
-***
+***  
 
-* Platforms:
-    *  [[AWS | AWS]]
-"_Sidebar.md" [noeol] 58L, 1362C
+* Platforms:  
+    *  [[AWS | AWS]]  
+"_Sidebar.md" [noeol] 58L, 1362C  
