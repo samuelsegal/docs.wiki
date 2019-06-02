@@ -1,0 +1,42 @@
+### Commands  
+* Add path to environment variable $PATH  
+  * `sudo vim /etc/paths`  
+* Sort the ls command
+  * `ls -l | sort -k 4` sorts by 4th field in list table  
+  * `ls -lt` sorts by date  
+* Count the number of files in a directory  
+  * `ls -l /directory/to/count | egrep -c '^-'` . 
+***  
+**Command Substitution**  
+* Use back ticks to return results of a command inside a command   
+  * to open every java file in vim:  vim \`locate *.java\
+  * same thing though in split window:  vim -o \`locate.java\`   
+
+**Typing emojies**  
+* Enter the following to bring up an emoji selection tool in any editor  
+  * `Cmd Ctrl Spacebar` 
+   
+**Vim**   
+* Select Rectangular block of code for copy / cut / paste  
+  * `ctl -> v`
+
+**Users / Groups**  
+* List all users on a system  
+  * $ cat /etc/passwd  
+* List logged in users / groups  
+  $ users  
+  $ groups | $ groups user_name  
+
+***  
+**Networking**  
+* List open ports  
+  *  netstat -putan | grep $PORT    
+  *  netstat -ln | awk '/^(tcp|udp)/ { split($4, a, /:/); print $1, a[2]}' | sort -u  
+  *  lsof -i :port -S   
+
+**Mac**  
+* Turn screen off while keeping computer on  
+  * ctl -> shift -> power button  
+
+  
+
