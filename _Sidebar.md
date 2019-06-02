@@ -46,4 +46,3 @@
 
 * Platforms:  
     *  [[AWS | AWS]]  
-"_Sidebar.md" [noeol] 58L, 1362C  
