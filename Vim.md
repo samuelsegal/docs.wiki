@@ -11,4 +11,6 @@ ctl u - Move back (up) 1/2 screen
 ## Random commands for common desire   
 * ```gg dG``` - Delete all lines in a file. gg brings you to first line, dG deletes to the last line.  
 * ```vim *.java``` -> ```:next``` OR shorthand version ```:n``` - vim *.java opens all the java files in a directory, :next or the shorthand version :n opens the next file sequentially.  
- 
+* ```:argadd secondFile.txt``` -> ```:argdo vs ``` - Opens the second file in vertical split mode.  
+  * ```:argdo sp``` - Horizontal split.  
+  * ```:argdo tabe``` - Tabs.  
