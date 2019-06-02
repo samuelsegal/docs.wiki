@@ -5,9 +5,7 @@
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
     *  Data   
-            *  [[Spring Data | Spring Data]]  
             *  [[MongoDB | MongoDB]]  
-            *  [[Elastic | Elastic]]  
             *  [[MySQL | MySQL]]  
     *  Font End  
             *  [[HTML5 | HTML5]]  
@@ -35,7 +33,7 @@
 
 ***  
 
-* Platforms:  
+* Platforms / Servers  
     *  [[AWS | AWS]]  
     *  [[Tomcat | Tomcat]]  
 
