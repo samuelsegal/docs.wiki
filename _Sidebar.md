@@ -1,8 +1,8 @@
-* [Home](Home)
- * [Overview](Overview)
- * [Projects](Projects)
-* Technologies:
-    *  Spring
+* [Home](Home)  
+ * [Overview](Overview)  
+ * [Projects](Projects)  
+* Technologies:  
+    *  Spring  
             *  [[Spring-boot | spring-boot]] 
             *  [[Spring Web MVC | Spring Web MVC]] 
     *  Data  
