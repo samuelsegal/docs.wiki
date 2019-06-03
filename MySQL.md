@@ -26,4 +26,7 @@
       FLUSH PRIVILEGES;
       \q  
 ```  
-* [[Open MYSQL Port on AWS | AWS]]
+* [[Open MYSQL Port on AWS | AWS]]  
+* Using home brew start stop the daemon:  
+  * ```brew services start mysql@5.6```  
+  * ```brew services stop mysql@5.6```  
