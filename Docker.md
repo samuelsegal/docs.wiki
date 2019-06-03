@@ -13,6 +13,7 @@
 * ```docker rmi $IMAGE_NAME``` - Delete an image  
 * ```docker rmi $(docker images -q -f dangling=true``` - Delete untagged ( dangling) images  
 * ```docker rmi $(docker images -q)```  
+* ```docker volume rm $(docker volume ls -f dangling=true -q)``` - Remove dangling volumes  
 
 ## Tags  
 * [registryhost/username/name:tag]  
