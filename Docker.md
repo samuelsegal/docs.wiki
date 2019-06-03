@@ -7,6 +7,8 @@
 * ``` docker images```  - list images
 * ```docker images -q --no-trunc``` - shows full key for each image  
 * ```docker run -p 27017:27017 -v /Users/samuelsegal/dev/docker/data/mongo:/data/db -d mongo```  
+* ```docker run -d --hostname samo-rabbit --name sam-rabbit -p 8080:15672 -p 5671:5671 -p 5672:5672 rabbitmq:3-management```  
+
 
 ## Tags  
 * [registryhost/username/name:tag]  
