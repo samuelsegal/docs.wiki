@@ -10,9 +10,9 @@
 * ```docker run -d --hostname samo-rabbit --name sam-rabbit -p 8080:15672 -p 5671:5671 -p 5672:5672 rabbitmq:3-management```  
 * ```docker rm $(docker ps -a -q)``` - Delete all stopped containers  
 * ```docker kill $(docker ps -q)``` - Kill all running processes  
-* ```docker rmi $IMAGE_NAME - Delete an image  
+* ```docker rmi $IMAGE_NAME``` - Delete an image  
 * ```docker rmi $(docker images -q -f dangling=true``` - Delete untagged ( dangling) images  
-* ```docker rmi $(docker images -q)  
+* ```docker rmi $(docker images -q)```  
 
 ## Tags  
 * [registryhost/username/name:tag]  
