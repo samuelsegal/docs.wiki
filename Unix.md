@@ -39,7 +39,7 @@
   *  ```netstat -putan | grep $PORT```    
   *  ```netstat -ln | awk '/^(tcp|udp)/ { split($4, a, /:/); print $1, a[2]}' | sort -u```  
   *  ```lsof -i :port -S```   
-* Using fkill ```npm install -g fkill```  we can kill processes running on a specific port using :  
+* Using fkill ```npm install fkill```  we can kill processes running on a specific port using :  
   *  ```fkill :8080```  
 
 **Mac**  
