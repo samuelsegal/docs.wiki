@@ -7,7 +7,7 @@
 * Count the number of files in a directory  
   * `ls -l /directory/to/count | egrep -c '^-'`  
 * Look at general host info  
-  * ```hostinfo```   
+  * ```hostinfo``` OR ```system_profiler``` for a more verbose report  
 
 * Check memory statistics 
   * ```top -l 1 | head -n 10 | grep PhysMem | sed 's/, /n /g'```   
