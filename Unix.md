@@ -6,6 +6,9 @@
   * `ls -lt` sorts by date  
 * Count the number of files in a directory  
   * `ls -l /directory/to/count | egrep -c '^-'` . 
+* Check memory statistics 
+  * ```top -l 1 | head -n 10 | grep PhysMem | sed 's/, /n /g'``` . 
+
 ***  
 **Command Substitution**  
 * Use back ticks to return results of a command inside a command   
