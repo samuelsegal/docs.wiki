@@ -11,3 +11,7 @@
 * use CDN's such as https://www.imgix.com/  
 * remove image meta data for more reasons than† performance. 
   * http://www.verexif.com/ 
+
+## Performance web page speed testing tools 
+* https://developers.google.com/speed/pagespeed/insights/  
+* https://www.webpagetest.org/  
