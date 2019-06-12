@@ -12,7 +12,7 @@
             *  [[HTML5 | HTML5]]  
     *  Mobile Dev  
             *  [[Android | Android]]  
-            *  [React-Native | React-Native]]
+            *  [[React-Native | React-Native]]  
 
 ***  
 
