@@ -14,6 +14,8 @@
 * ```docker rmi $(docker images -q -f dangling=true``` - Delete untagged ( dangling) images  
 * ```docker rmi $(docker images -q)```  
 * ```docker volume rm $(docker volume ls -f dangling=true -q)``` - Remove dangling volumes  
+* ```docker exec -it containerid /bin/bash``` - get inside  
+* ``` sudo npm install -g goinside``` then ```goinside docker_container_name```  
 
 ## Tags  
 * [registryhost/username/name:tag]  
