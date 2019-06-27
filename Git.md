@@ -1,6 +1,6 @@
 ### Git Notes  
 ***  
-clear git history, helps when by accident you may have publicized an api key:   
+removing git cached
 *  Unstage and remove paths to your file from index recursively.  
 *  Add all your files back in to index following .gitignore rules.  
 *  Commit all your files back to the index.  
