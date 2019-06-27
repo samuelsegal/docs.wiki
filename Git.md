@@ -1,4 +1,16 @@
 ### Git Notes  
+***
+### Clear public history  
+Basically, create a temp branch, delete the original branch and rename temp branch with no history to master.    
+* ```git checkout --orphan temp_branch```  
+* ```git add -A```  
+* ```git commit -m 'clearing history'```  
+* ```git branch -D master```  
+* ```git branch -m master```  
+* ```git push -f origin master```  
+I believe the following line is required if you want to simply use git pull and git push rather than git pull origin master and git push origin master. It maybe that the above command  could only be ```git push -f```. However I did not test to make sure yet.  
+* ```git push --set-upstream origin master```  
+
 ***  
 removing git cached
 *  Unstage and remove paths to your file from index recursively.  
