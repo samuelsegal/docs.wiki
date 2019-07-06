@@ -12,6 +12,11 @@
   * ```top -l 1 | head -n 10 | grep PhysMem | sed 's/, /n /g'```   
 * sudo the previous command  
   * ```sudo !!``` so if previous command was ```vi /etc/hosts```, ```sudo !!``` would execute ```sudo vi /etc/hosts```  
+* avoid  command being in history  
+  * Simply prefix command with a leading space  
+* bring the previous into an editor so you can modify and rerun. (good for long bad commands, replaces the need to use up key and slowly moving cursor to fix previous command) 
+  * ```fc```  
+
 
 ***  
 **Command Substitution**  
