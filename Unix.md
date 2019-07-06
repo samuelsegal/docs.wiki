@@ -23,6 +23,9 @@
   * ```mkdir -p folder/{1...100}``` - creates folder/1 folder/2 ...  
 * exit terminal, leaving all processes running  
   * ```disown -a && exit```  
+* Intercept stdout to and log to file  
+  * ```tee -a log``` - ```cat file.txt | cat > /dev/null``` could be logged via ```cat file.txt | tee -a log.log | cat > /dev/null ```  
+ 
 
 ***  
 **Command Substitution**  
