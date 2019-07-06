@@ -21,6 +21,9 @@
 * Create many folders with 1 command  
   * ```mkdir -p folder/{f1,f2,f3}/{n1,n2,n3}```  - creates /folder/f1/n1 /folder/f1/f2 ...  
   * ```mkdir -p folder/{1...100}``` - creates folder/1 folder/2 ...  
+* exit terminal, leaving all processes running  
+  * ```disown -a && exit```  
+
 ***  
 **Command Substitution**  
 * Use back ticks to return results of a command inside a command   
