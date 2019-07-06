@@ -12,12 +12,15 @@
   * ```top -l 1 | head -n 10 | grep PhysMem | sed 's/, /n /g'```   
 * sudo the previous command  
   * ```sudo !!``` so if previous command was ```vi /etc/hosts```, ```sudo !!``` would execute ```sudo vi /etc/hosts```  
-* avoid  command being in history  
+* Avoid  command being in history  
   * Simply prefix command with a leading space  
-* bring the previous into an editor so you can modify and rerun. (good for long bad commands, replaces the need to use up key and slowly moving cursor to fix previous command) 
+* Bring the previous into an editor so you can modify and rerun. (good for long bad commands, replaces the need to use up key and slowly moving cursor to fix previous command) 
   * ```fc```  
-
-
+* Tunnel with ssh. Below command will bind local port 3000 to remote host's 127.0.0.1 on port 8080. Helpful when a need to access a private resource on cloud server without exposing port is desired.   
+  * ssh -L 3000:127.0.0.1:8080 root@remote-host.com -N
+* Create many folders with 1 command  
+  * ```mkdir -p folder/{f1,f2,f3}/{n1,n2,n3}```  - creates /folder/f1/n1 /folder/f1/f2 ...  
+  * ```mkdir -p folder/{1...100}``` - creates folder/1 folder/2 ...  
 ***  
 **Command Substitution**  
 * Use back ticks to return results of a command inside a command   
