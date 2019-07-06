@@ -8,9 +8,10 @@
   * `ls -l /directory/to/count | egrep -c '^-'`  
 * Look at general host info  
   * ```hostinfo``` OR ```system_profiler``` for a more verbose report  
-
 * Check memory statistics 
   * ```top -l 1 | head -n 10 | grep PhysMem | sed 's/, /n /g'```   
+* sudo the previous command  
+  * ```sudo !!``` so if previous command was ```vi /etc/hosts```, ```sudo !!``` would execute ```sudo vi /etc/hosts```  
 
 ***  
 **Command Substitution**  
@@ -25,6 +26,7 @@
 **Vim**   
 * Select Rectangular block of code for copy / cut / paste  
   * `ctl -> v`
+
 
 **Users / Groups**  
 * List all users on a system  
