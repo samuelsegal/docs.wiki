@@ -6,6 +6,12 @@
   * `ls -lt` sorts by date  
 * Count the number of files in a directory  
   * `ls -l /directory/to/count | egrep -c '^-'`  
+* Find and PRINT all files NOT of a certain type including subdirectories  
+  * `find . -not -name '*.ts' -type f -print`  
+* Find and PRINT all files OF a certain type including subdirectories  
+  * `find . -name '*.ts' -type f -print`  
+* Find and DELETE all files NOT of a certain type including subdirectories  
+  * `find . -not -name '*.ts' -type f -print`  
 * Look at general host info  
   * ```hostinfo``` OR ```system_profiler``` for a more verbose report  
 * Check memory statistics 
