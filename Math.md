@@ -8,9 +8,11 @@
   * ```log2(8) = 3``` - 2 to the power of 3 is 8 (2*2*2)  
   * ```log2(value) = exponent``` - 2 exponent = value. I assume exponent is ```to the power of``` 
 
-## Big 0  
+## Big 0  - Logarithm Time(Speed) Complexity and Logarithm space( literally space in memory or on disk )   complexities
 * O(1)  
 * O(log n)  
 * O(n)  
 * O(nlog n)  
 * O(n2)   
+
+## Comple4
