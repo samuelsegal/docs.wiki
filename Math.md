@@ -9,7 +9,8 @@
   * ```log2(value) = exponent``` - 2 exponent = value. I assume exponent is ```to the power of``` 
 
 ## Big 0  
-### Logarithm Time(Speed) Complexity and Logarithm space( literally space in memory or on disk )   complexities
+#### Logarithm Time Complexity  - Speed
+#### Logarithm space complexities - literally space in memory or on disk, like number of Objects or array elements created  
 * O(1)  
 * O(log n)  
 * O(n)  
