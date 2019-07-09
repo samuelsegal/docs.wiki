@@ -6,6 +6,8 @@
   * `ls -lt` sorts by date  
 * Count the number of files in a directory  
   * `ls -l /directory/to/count | egrep -c '^-'`  
+* List or find all files in a directory and its subdirectories  
+ * `find . -type f`  
 * Find and PRINT all files NOT of a certain type including subdirectories  
   * `find . -not -name '*.ts' -type f -print`  
 * Find and PRINT all files OF a certain type including subdirectories  
