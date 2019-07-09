@@ -2,6 +2,7 @@
 * [Overview](Overview)  
   * [[Web Page Performance Notes | Web Page Performance Notes]]  
 * [Projects](Projects)  
+* [Math](Math)  
 * Technologies:  
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
