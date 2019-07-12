@@ -1,4 +1,8 @@
 ### Git Notes  
+### Git commands  
+* ```git diff HEAD  --name-only``` - lists uncommitted files  
+* ```git status```  - displays current status  
+
 ***
 ### Clear public history  
 Basically, create a temp branch, delete the original branch and rename temp branch with no history to master.    
