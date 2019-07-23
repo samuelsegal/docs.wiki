@@ -3,6 +3,8 @@
   * [[Web Page Performance Notes | Web Page Performance Notes]]  
 * [Projects](Projects)  
 * [Math](Math)  
+* Languages:  
+    *  [[TypeScript | TypeScript]]  
 * Technologies:  
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
