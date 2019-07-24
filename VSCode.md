@@ -1,5 +1,3 @@
-# VSCode  
-
 #### Debugging Node for Typescript   
 * Click on debug icon in left menu.  
 * Click on Add configuration @ the top of debug view.  
