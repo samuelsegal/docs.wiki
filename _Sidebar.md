@@ -32,6 +32,7 @@
 
 * IDE  
     *  [[Eclipse | Eclipse]]  
+    *  [[VSCode | VSCode]]  
 
 * Version Control   / Build Automation /Continuous Integration  
     *  [[Git | Git]]  
