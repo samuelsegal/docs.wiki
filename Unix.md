@@ -35,6 +35,8 @@
   * ```tee -a log``` - ```cat file.txt | cat > /dev/null``` could be logged via ```cat file.txt | tee -a log.log | cat > /dev/null ```  
 * invoke utility immune to hangups. i.e. Signal SIGHUP will be ignored 
   * ```nohup```  - no hangup   
+* search file content  
+  * ```find . -name '*.js' -print | xargs grep reverse``` - searches current dir for all javascript files that contain the word reverse  
 
 ***  
 **Command Substitution**  
