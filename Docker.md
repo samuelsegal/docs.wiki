@@ -1,5 +1,15 @@
 ## Docker  
 
+### Connecting to MySQL running on Docker  
+* First it must be know that we cannot directly connect to a docker ip unless we are in docker land.
+* So first install mysql docker 
+  * ```docker run --name=some-mysql -e MYSQL_ROOT_PASSWORD=password -d mysql:latest``` 
+#### Then to connect we have many options  
+Option 1) Connect to the container and use local mysql cli 
+* ```docker exec -it some-mysql bash```  - connects us to the mysql machine
+* ```mysql -u root -p``` - connects us to mysql cli  
+Option 2) Write a spring boot app and deploy it to its own docker container.  
+
 ### Commands  
 * ```docker help```  
 * ```docker ps```  
