@@ -1,7 +1,7 @@
 ## Docker  
 
 ### Connecting to MySQL running on Docker  
-* First it must be know that we cannot directly connect to a docker ip unless we are in docker land.
+* First it must be know that this describes how to connect from a docker client to a docker server. Out of the box docker will not allow a mysql client running outside of the docker network to access a docker ip.  
 * So first install mysql docker 
   * ```docker run --name=some-mysql -e MYSQL_ROOT_PASSWORD=password -d mysql:latest``` 
 #### Then to connect we have many options  
