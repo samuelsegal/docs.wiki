@@ -11,6 +11,7 @@ Option 1) Connect to the container and use local mysql cli
 Option 2) Write a spring boot app and deploy it to its own docker container.  
 
 ### Commands  
+* ```docker logs -t $Container_Name```  
 * ```docker help```  
 * ```docker ps```  
 * ```docker image inspect mongo```    
