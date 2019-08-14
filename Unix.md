@@ -72,6 +72,7 @@
 **Mac**  
 * Turn screen off while keeping computer on  
   * ctl -> shift -> power button  
-
+* Snip Tool for screen shots  
+  * Simply click ```⌘ -> ⇧ -> 5``` or Command->Shift->5  
   
 
