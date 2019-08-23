@@ -4,6 +4,11 @@
 * ```git status```  - displays current status  
 
 ***
+### Push new branch  
+* ```git checkout -b <branch>```  
+* ```git push -u origin <branch>```  
+
+***
 ### Clear public history  
 Basically, create a temp branch, delete the original branch and rename temp branch with no history to master.    
 * ```git checkout --orphan temp_branch```  
