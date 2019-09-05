@@ -6,7 +6,7 @@
 * Resource Server
 * Authorization Server
 
-## Flows  
+## Flows  / Grant Types  
 * Password  
 
 ### Notes  
