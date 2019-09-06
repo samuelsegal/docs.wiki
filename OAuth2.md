@@ -22,6 +22,17 @@
 * Resource Owner Password Credentials Flow - for trusted applications  
   * Application will request token with credentials  ( master key )  
   * Auth server returns Access resource
+## Token Implementations  
+* SAML (Security Assertion Markup Language) - Lots of crypt options.  
+* Simple Web Token (joined venture microsoft, google and yahoo)  
+* JWT (JSON Web Tokens)  - header.payload.signature  
+  * Header  
+    ```
+    {
+     "typ":"JWT"
+     "alg":"HS256"
+    }
+    ``` 
 
 ### Notes  
 * Do not expose refresh token to js client.  
