@@ -42,6 +42,7 @@
       "admin":true
     }
     ```  
+  * Signature  - guarantees the integrity of token, contains Header Payload encrypted with a Secret.  
 
 ### Notes  
 * Do not expose refresh token to js client.  
@@ -49,8 +50,9 @@
 * access tokens should be short lived, 30 seconds  
 * Do not store credential in url's, use JSON format in the body instead   
 * Store access tokens in cookie or session.storage  
+* Spring security - token stores are configured in the Authorization Server configuration that implements AuthorizationServerConfigurerAdapter  
 
-
+### More Notes:  
 * The main disadvantage of using the Password Flow directly in the front end is that we're exposing the client credentials into the public front end.
 
 * A simple alternative would be using the Implicit Flow - which has the advantage of being designed specifically for public clients. The disadvantage of this particular flow is that it provides a bad user experience, as it requires a redirect. That, coupled with the fact that it doesn't support Refresh Tokens makes it less than ideal as well.
