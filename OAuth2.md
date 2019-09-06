@@ -7,7 +7,21 @@
 * Authorization Server
 
 ## Flows  / Grant Types  
-* Password  
+* Authorization Code Flow - requires redirect, for classical server rendered web apps
+  * Request authorization
+  * Request token
+  * Access resource  
+* Implicit Flow - for mobile / native clients (public clients)  
+  * Request authorization and token  
+  * Access resource 
+  * Based on redirection, so the client must be redirection capable  
+* Client Credentials Flow - for client to service communication
+  * Request access with client credentials (client id and secret)  
+  * Get access token and access resource . 
+  * No resource owner involved, so no user credentials are a user
+* Resource Owner Password Credentials Flow - for trusted applications  
+  * Application will request token with credentials  ( master key )  
+  * Auth server returns Access resource
 
 ### Notes  
 * Do not expose refresh token to js client.  
