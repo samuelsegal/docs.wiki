@@ -26,7 +26,7 @@
 * SAML (Security Assertion Markup Language) - Lots of crypt options.  
 * Simple Web Token (joined venture microsoft, google and yahoo)  
 * JWT (JSON Web Tokens)  - header.payload.signature  
-  * Header  
+  * Header  - Base64 encoded  
     ```
     {
      "typ":"JWT"
