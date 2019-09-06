@@ -29,10 +29,19 @@
   * Header  - Base64 encoded  
     ```
     {
-     "typ":"JWT"
+     "typ":"JWT",
      "alg":"HS256"
     }
     ``` 
+  * Payload  
+    ```
+    {
+      "iss":"auth.gigety.com",
+      "exp":"12000219234",
+      "name":"samo",
+      "admin":true
+    }
+    ```  
 
 ### Notes  
 * Do not expose refresh token to js client.  
