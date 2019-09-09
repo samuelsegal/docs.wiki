@@ -20,7 +20,8 @@
 ***  
 
 * Security  
-  * [[OAuth2 | OAuth2 ]]
+  * [[OAuth2 | OAuth2 ]]  
+  * [[SpringSecurity | SpringSecurity ]]  
 
 ***  
 
