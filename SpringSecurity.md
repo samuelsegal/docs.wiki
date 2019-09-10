@@ -14,11 +14,15 @@
 * regenerate salt when credentials are updated
 * use (CSPRNG) Cryptographically Secure Pseudo-Random Number Generator 
 
-## Recommended Salt  
+#### Recommended Salt  
 * unique per credentials . 
 * fixed-length . 
 * cryptographically-strong . 
 * random value . 
+
+#### Storing salt
+* public storage is fine  
+* should be store next to has , along with user info  
 
 
 ## SPEL  
