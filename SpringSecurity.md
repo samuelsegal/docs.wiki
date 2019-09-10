@@ -12,6 +12,15 @@
 * Salt - adding an extra secret value to the end of the password, extending the length of the original password. If password = howdy and salt = #$@%th then the salted pw is  howdy#$@%th. This helps protect against people who use simple word passwords and dictionary attacks.    
   * To make this more difficult you can use random salts, one for each password. It obviously needs to be stored in the database somewhere matched up with the user account, but it does make brute force attacking much more difficult. Finally, you can create a salt from multiple parts, you can use the current date-time, the username, a secret phrase, a random value, or a combination of all of these.  
 
+### Key stretching 
+* slow down the hash process, usually to around 500 milliseconds. this helps protect against brute force.  
+* be careful for DoS as this extra processing can hog system.  
+
+### Bcryt   
+* uses random salt
+* uses key stretching  
+
+
 ## Salt 
 * do not use single system-wide value - hashes for duplicated pw's will be same  
 * do not use very short value such as username  
