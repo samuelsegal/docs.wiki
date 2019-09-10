@@ -1,3 +1,9 @@
+## Attacks  
+* Passive attack -  Wire sniffing, man in the middle, replay attacks
+* Active Online attack - attacker encounters with user account
+* Offline attacks - cracking passwords in database direct
+* non technical attack - social engineering, dumpster diving, keystroke spying
+
 ## SPEL  
 
 
