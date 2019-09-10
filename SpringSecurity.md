@@ -4,6 +4,12 @@
 * Offline attacks - cracking passwords in database direct
 * non technical attack - social engineering, dumpster diving, keystroke spying
 
+## Encryption vs. Hash vs. Salt  
+* Encryption - use same algorithm to encrypt and decrypt  
+* Hash - unable to decode. Use same algorithm, so we can check if the encrypted subject (password, privately shared secret) is the same as the one stored. However there is know way to decrypt back to plain text.  
+  * Message Authentication Code or Hash Based Message Authentication Code  
+  * Hashed values will require some kind of brute force / dictionary / or rainbow table attack to solve the hashed encryption.   
+
 ## Salt 
 * do not use single system-wide value - hashes for duplicated pw's will be same  
 * do not use very short value such as username  
