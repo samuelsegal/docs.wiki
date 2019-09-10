@@ -16,10 +16,14 @@
 * slow down the hash process, usually to around 500 milliseconds. this helps protect against brute force.  
 * be careful for DoS as this extra processing can hog system.  
 
-### Bcryt   
-* uses random salt
-* uses key stretching  
-
+### Bcryt  -   $2a$10$(22 character salt)(31 character hash value)
+* uses random salt 
+* uses key stretching
+* bcrypt hashes start with $2a$  
+* the following number$ represents the strength used for key stretching. default for spring is 10$  
+  * $2a$10$ - bcrypt has with key stretch strength of 10
+* this is followed by 22 character salt  
+* followed by 31 character hash value
 
 ## Salt 
 * do not use single system-wide value - hashes for duplicated pw's will be same  
