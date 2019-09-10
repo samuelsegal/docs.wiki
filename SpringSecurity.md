@@ -22,8 +22,9 @@
 * bcrypt hashes start with $2a$  
 * the following number$ represents the strength used for key stretching. default for spring is 10$  
   * $2a$10$ - bcrypt has with key stretch strength of 10
-* this is followed by 22 character salt  
-* followed by 31 character hash value
+* this is followed by a 22 character salt  
+* followed by 31 character hash value 
+  -- numbers may very?  
 
 ## Salt 
 * do not use single system-wide value - hashes for duplicated pw's will be same  
