@@ -47,7 +47,12 @@
 * should be store next to has , along with user info  
 
 
-## SPEL  
+## Adding Custom Filter to filter chain.
+* Create a class implementing Filter
+* in configure method of WebSecurityConfigurerAdapter implementation add filter to the HttpSecurity security parameter http. Examples: 
+  * http.addFilterBefore(newFilter, AnonymousAuthenticationFilter.class)
+  * http.addFilterAfter(newFilter, HeaderWriterFilter.class)
+  * to view spring securities full filter chain - add a breakpoint to FilterSecurityInterceptor.doFilter(ServletRequest request, ServletResponse response,FilterChain chain)
 
 
 #### Reference:  
