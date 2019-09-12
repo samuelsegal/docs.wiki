@@ -54,6 +54,11 @@
   * http.addFilterAfter(newFilter, HeaderWriterFilter.class)
   * to view spring securities full filter chain - add a breakpoint to FilterSecurityInterceptor.doFilter(ServletRequest request, ServletResponse response,FilterChain chain)
 
+## Important Classes: 
+* org.springframework.security.web.access.intercept.FilterSecurityInterceptor
+  * begins filter chain  
+* org.springframework.security.authentication.ProviderManager  
+  * configures Auth providers to use  
 
 #### Reference:  
 * https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/  
