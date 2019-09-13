@@ -1,0 +1,1 @@
+* ```./gradlew build -x test``` - builds without running tests. The -x command will exclude specified tasks from executing 
