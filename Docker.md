@@ -24,13 +24,13 @@ This requires both containers to be on the same docker network
 * Dockerfile example:  
 ```
 From openjdk:8
-copy ./build/libs/gigety-user-registration-0.0.1-SNAPSHOT.jar gigety-user-registration-0.0.1-SNAPSHOT.jar
-CMD ["java","-jar","gigety-user-registration-0.0.1-SNAPSHOT.jar"]
+copy ./build/libs/app-0.0.1-SNAPSHOT.jar app-0.0.1-SNAPSHOT.jar
+CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 ```  
 * ```gradlew build``` - build the spring-boot application  
 * ```docker image build -t $IMAGE_NAME_OF_YOUR_CHOICE .```  
 * ```docker images``` - you should see your new image in the list.  
-* ```docker container run --network gigety --name gigety-user-registration -p 8080:8080 -e ENV_VARIABLE=$ENV_VARIABLE -d gigety-user-registration```  
+* ```docker container run --network network_name --name app -p 8080:8080 -e ENV_VARIABLE=$ENV_VARIABLE -d app```  
   * runs gigety-user-registration on gigety network : port: 8080   
   * also -e sets environment variables. so for spring-boot apps that use environment variables in .yml such as spring.mail.password=${GMAIL_SECRET}, we can pass these variables using -e, super helpful.  
 
