@@ -1,4 +1,5 @@
 ## Docker  
+* ```systemctl start docker``` - start docker  
 * ```docker ps -a``` - list all docker containers   
 * ```docker start $CONTAINER_ID```  - starts a docker container  
 
@@ -17,6 +18,10 @@
 ## Connecting Spring boot docker container to mysql docker container  
 
 This requires both containers to be on the same docker network  
+
+## Network  
+* ```docker network ls``` - list docker networks   
+* ```docker network connect $DOCK_CONTAINER_NAME $NETWORK_NAME```  - Adds a container to an existing network  
 
 
 ### Commands  
@@ -43,3 +48,4 @@ This requires both containers to be on the same docker network
 
 ## References . 
 * https://springframework.guru/docker-cheat-sheet-for-spring-devlopers/   
+* https://www.javainuse.com/devOps/docker/docker-mysql  
