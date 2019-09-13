@@ -7,10 +7,11 @@
 * So first install mysql docker 
   * ```docker run --name=some-mysql -e MYSQL_ROOT_PASSWORD=password -d mysql:latest``` 
 #### Then to connect we have many options  
-Option 1) Connect to the container and use local mysql cli 
-* ```docker exec -it some-mysql bash```  - connects us to the mysql machine
-* ```mysql -u root -p``` - connects us to mysql cli  
-Option 2) Write a spring boot app and deploy it to its own docker container.  
+1. Connect to the container and use local mysql cli 
+   * ```docker exec -it some-mysql bash```  - connects us to the mysql machine
+   * ```mysql -u root -p``` - connects us to mysql cli  
+
+2. Write a spring boot app and deploy it to its own docker container.   
 
 ### Commands  
 * ```docker logs -t $Container_Name```  
