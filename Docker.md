@@ -21,7 +21,7 @@ This requires both containers to be on the same docker network
 
 ## Network  
 * ```docker network ls``` - list docker networks   
-* ```docker network connect $DOCK_CONTAINER_NAME $NETWORK_NAME```  - Adds a container to an existing network  
+* ```docker network connect $NETWORK_NAME $DOCK_CONTAINER_NAME```  - Adds a container to an existing network  
 
 
 ### Commands  
