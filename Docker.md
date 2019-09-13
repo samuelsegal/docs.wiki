@@ -13,6 +13,11 @@
 
 2. Write a spring boot app and deploy it to its own docker container.   
 
+## Connecting Spring boot docker container to mysql docker container  
+
+This requires both containers to be on the same docker network  
+
+
 ### Commands  
 * ```docker logs -t $Container_Name```  
 * ```docker help```  
