@@ -43,10 +43,6 @@
 * Use back ticks to return results of a command inside a command   
   * to open every java file in vim:  vim \`locate *.java\
   * same thing though in split window:  vim -o \`locate.java\`   
-
-**Typing emojies**  
-* Enter the following to bring up an emoji selection tool in any editor  
-  * `Cmd Ctrl Spacebar` 
    
 **Vim**   
 * Select Rectangular block of code for copy / cut / paste  
@@ -75,4 +71,6 @@
 * Snip Tool for screen shots  
   * Simply click ```⌘ -> ⇧ -> 5``` or Command->Shift->5  
   
-
+**Typing emojies**  
+* Enter the following to bring up an emoji selection tool in any editor  
+  * `Cmd Ctrl Spacebar` 
