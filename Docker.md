@@ -2,7 +2,8 @@
 * ```docker ps -a``` - list all docker containers   
 * ```docker start $CONTAINER_ID```  - starts a docker container  
 
-### Connecting to MySQL running on Docker  
+## Connecting to MySQL running on Docker  
+
 * First it must be know that this describes how to connect from a docker client to a docker server. Out of the box docker will not allow a mysql client running outside of the docker network to access a docker ip.  
 * So first install mysql docker 
   * ```docker run --name=some-mysql -e MYSQL_ROOT_PASSWORD=password -d mysql:latest``` 
