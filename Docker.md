@@ -20,6 +20,19 @@
 ## Connecting Spring boot docker container to mysql docker container  
 
 This requires both containers to be on the same docker network  
+* Create a file named Dockerfile in the root directory of your spring-boot application  
+* Dockerfile example:  
+```
+From openjdk:8
+copy ./build/libs/gigety-user-registration-0.0.1-SNAPSHOT.jar gigety-user-registration-0.0.1-SNAPSHOT.jar
+CMD ["java","-jar","gigety-user-registration-0.0.1-SNAPSHOT.jar"]
+```  
+* ```gradlew build``` - build the spring-boot application  
+* ```docker image build -t $IMAGE_NAME_OF_YOUR_CHOICE .```  
+* ```docker images``` - you should see your new image in the list.  
+* ```docker container run --network gigety --name gigety-user-registration -p 8080:8080 -d gigety-user-registration```  
+  * runs gigety-user-registration on gigety network : port: 8080   
+
 
 ## Network  
 * ```docker network ls``` - list docker networks   
