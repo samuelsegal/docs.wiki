@@ -54,6 +54,28 @@
   * http.addFilterAfter(newFilter, HeaderWriterFilter.class)
   * to view spring securities full filter chain - add a breakpoint to FilterSecurityInterceptor.doFilter(ServletRequest request, ServletResponse response,FilterChain chain)
 
+# Authorization  
+
+### Access decision manager  
+* AffirmativeBased - any affirmative role grants access
+* ConsensusBased - a majority of affirmative vote will grant access  
+* UnanimousBase - all 1affirmative votes are required to grant access
+
+Default is affirmative based. Works with RoleVoter and AuthenticatedVoter  
+
+### Voters
+* Base class AccessDecisionVoter  
+* Implementations: 
+   * Role  ( also hierarchical roles)  
+   * Authenticated  
+   * Web expressions  
+   * ACL (access control list)  
+   
+## Role / Privilege Topology  
+* Many User to many Roles  
+* Many Roles to many Privileges  
+
+
 ## Important Classes: 
 * org.springframework.security.web.access.intercept.FilterSecurityInterceptor
   * begins filter chain  
