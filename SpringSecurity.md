@@ -81,6 +81,8 @@ Default is affirmative based. Works with RoleVoter and AuthenticatedVoter
   * begins filter chain  
 * org.springframework.security.authentication.ProviderManager  
   * configures Auth providers to use  
+* org.springframework.security.access.intercept.AbstractSecurityInterceptor  
+  
 
 #### Reference:  
 * https://docs.spring.io/spring-security/site/docs/current/reference/htmlsingle/  
