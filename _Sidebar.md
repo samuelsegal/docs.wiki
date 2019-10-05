@@ -11,6 +11,7 @@
     *  Data   
             *  [[MongoDB | MongoDB]]  
             *  [[MySQL | MySQL]]  
+            *  [[Redis | Redis]]  
     *  Font End  
             *  [[HTML5 | HTML5]]  
     *  Mobile Dev  
