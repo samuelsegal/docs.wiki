@@ -15,3 +15,4 @@ ctl u - Move back (up) 1/2 screen
 * ```:argadd secondFile.txt``` -> ```:argdo vs ``` - Opens the second file in vertical split mode.  
   * ```:argdo sp``` - Horizontal split.  
   * ```:argdo tabe``` - Tabs.  
+* ```G``` - Move cursor to last line of file  
