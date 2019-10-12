@@ -6,7 +6,9 @@
 ***
 ### Branching  
 * ```git branch -a``` - returns alit of all available branches, local and remote.  
-* ```git show --summary `git merge-base foo master``` - displays creation date for branch.  
+* Display creation date for branch.  
+  * ```git show --summary `git merge-base foo master```  
+  * ```git reflog --date=local | grep foo```  
 ##### Push new branch  
 * ```git checkout -b <branch>```  
 * ```git push -u origin <branch>```  
