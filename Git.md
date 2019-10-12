@@ -2,11 +2,11 @@
 ### Git commands  
 * ```git diff HEAD  --name-only``` - lists uncommitted files  
 * ```git status```  - displays current status  
-
+* ```gitk``` - git tool kit  
 ***
 ### Branching  
 * ```git branch -a``` - returns alit of all available branches, local and remote.  
-
+* ```git show --summary `git merge-base foo master``` - displays creation date for branch.  
 ##### Push new branch  
 * ```git checkout -b <branch>```  
 * ```git push -u origin <branch>```  
