@@ -9,6 +9,12 @@
 db.collection.createIndex( { <location field> : "2dsphere" } )  
 ```  
 * Remove all indexes  
-  db.collection.dropIndexes()
+  db.collection.dropIndexes()  
+
+## Docker  
+* ```docker run -d -p 27017-27019:27017-27019 --name mongodb mongo:4.0.4```  
+* ```docker exec -it mongodb bash```  
+* ```mongo```  
+* ```shoqw dbs```  
 
 
