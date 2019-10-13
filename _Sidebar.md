@@ -24,7 +24,7 @@
 * Security  
   * [[OAuth2 | OAuth2 ]]  
   * [[SpringSecurity | SpringSecurity ]]  
-
+  * [[JWT | JWT ]]  
 ***  
 
 * Dev Ops / Administrative   
