@@ -10,4 +10,7 @@
 
 ## Middle Ware  
 * works similar to the filter chain in servlets  
-* Intercepts actions before they are sent the reducer
+* Intercepts actions before they are sent the reducer  
+
+### Absolute Path configuration  
+* create .env file in root dir and add ```NODE_PATH=src/```  
