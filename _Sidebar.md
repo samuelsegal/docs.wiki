@@ -3,16 +3,16 @@
   * [[Web Page Performance Notes | Web Page Performance Notes]]  
 * [Projects](Projects)  
 * [Math](Math)  
-* Languages:  
+
+* Technologies / Languages:  
     *  [[TypeScript | TypeScript]]  
-* Technologies:  
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
     *  Data   
             *  [[MongoDB | MongoDB]]  
             *  [[MySQL | MySQL]]  
             *  [[Redis | Redis]]  
-    *  Font End  
+    *  Front End  
             *  [[HTML5 | HTML5]]  
             *  [[ReactJS | ReactJS]]   
     *  Mobile Dev  
