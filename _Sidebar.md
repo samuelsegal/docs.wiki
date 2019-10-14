@@ -25,6 +25,7 @@
   * [[OAuth2 | OAuth2 ]]  
   * [[SpringSecurity | SpringSecurity ]]  
   * [[JWT | JWT ]]  
+  * [[CORS | CORS]]  
 ***  
 
 * Dev Ops / Administrative   
