@@ -1,5 +1,3 @@
-# Notes 
- - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
 
 ## State 
 * Only usable in class components other than through hooks.
@@ -19,7 +17,10 @@
 * Intercepts actions before they are sent the reducer  
 
 ## Hooks  
-* makes state available to functional components, otherwise functions components have no state.  
+* makes state available to functional components, otherwise functions components have no state.   
+
+## Random Notes 
+ - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
 
 ### Absolute Path configuration  
 * create .env file in root dir and add ```NODE_PATH=src/```  
