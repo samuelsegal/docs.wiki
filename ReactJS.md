@@ -4,6 +4,7 @@
 * 'State' is a JS object that contains data relevant to a component.  
 * Updating state on a component causes component to rerender.
 * state must be initialized when a component is created. 
+* Can only be updated via setState({}).  
 
 ## Higher Order Components (HOC)  
 #### Steps to Building a HOC  
