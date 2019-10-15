@@ -15,7 +15,7 @@
 
 ## Middle Ware  
 * works similar to the filter chain in servlets  
-* Intercepts actions before they are sent the reducer  
+* Intercepts actions before they are sent to the reducer  
 
 ## Hooks  
 * makes state available to functional components, otherwise functions components have no state.   
