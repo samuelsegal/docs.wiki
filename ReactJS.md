@@ -1,6 +1,12 @@
 # Notes 
  - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
 
+## State 
+* Only usable in class components other than through hooks.
+* 'State' is a JS object that contains data relevant to a component.  
+* Updating state on a component causes component to rerender.
+* state must be initialized when a component is created. 
+
 ## Higher Order Components (HOC)  
 #### Steps to Building a HOC  
 * Write the logic you want to reuse in a component  
@@ -11,6 +17,9 @@
 ## Middle Ware  
 * works similar to the filter chain in servlets  
 * Intercepts actions before they are sent the reducer  
+
+## Hooks  
+* makes state available to functional components, otherwise functions components have no state.  
 
 ### Absolute Path configuration  
 * create .env file in root dir and add ```NODE_PATH=src/```  
