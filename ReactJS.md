@@ -4,7 +4,15 @@
 * 'State' is a JS object that contains data relevant to a component.  
 * Updating state on a component causes component to rerender.
 * state must be initialized when a component is created. 
-* Can only be updated via setState({}).  
+* Can only be updated via setState({}).
+  
+## Controlled Elements
+* state of the html element is saved in the state object.
+* Flow  
+  1) user types in input
+  2) callback gets invoked   
+  3) call setState with new value  
+  4) component re-renders with value of updated state object's value  
 
 ## Higher Order Components (HOC)  
 #### Steps to Building a HOC  
