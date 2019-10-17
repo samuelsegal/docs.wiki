@@ -36,3 +36,6 @@ export const fetchPosts = () => async dispatch => {
 * Produces state or data to be used inside of your app using only previous state and the action.
 * Must not reach out 'out of itself' to decide what value to return.
 * Must not mutate its input state arg.    
+
+### References
+* https://github.com/reduxjs/redux  
