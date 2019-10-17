@@ -1,0 +1,1 @@
+* memoized is similar to a redis cache service but in javascript.  
