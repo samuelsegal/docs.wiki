@@ -12,4 +12,11 @@ Action Creator → Action → dispatch → Reducers → State
 * the updated state causews redux/react-redux causes react app to ere-render
 
 ## Redux Thunk  
-Allows an action creator to return either an action object with a type and optional payload or a function. If it is a function it will invoke the function with the dispatch and getState functions which will then eventually return the action object in which it passes on to the reducers as normal. Redux thunk allows us to return async/await functions, otherwise an error will be thrown saying that actions must be objects with a type property.  So instead of returning an action object from our action creator we will return an async / await function that accepts a dispatch and getState function. We can then wait four our api response, and call dispatch with our action object {type: 'type', payload: 'optional payload'} which will then propagate to reducers.
+Allows an action creator to return either an action object with a type and optional payload or a function. If it is a function it will invoke the function with the dispatch and getState functions which will then eventually return the action object in which it passes on to the reducers as normal. Redux thunk allows us to return async/await functions, otherwise an error will be thrown saying that actions must be objects with a type property.  So instead of returning an action object from our action creator we will return an async / await function that accepts a dispatch and getState function. We can then wait four our api response, and call dispatch with our action object {type: 'type', payload: 'optional payload'} which will then propagate to reducers.  
+```
+export const fetchPosts = () => async dispatch => {
+  const response = await jsonPlaceholder.get('/posts');
+
+  dispatch({ type: 'FETCH_POSTS', payload: response.data });
+};
+```  
