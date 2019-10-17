@@ -44,7 +44,7 @@ export default (state = [], action.payload) => {
     case 'FETCH_POSTS': 
       return {...state, action.payload};
     case 'DELETE_POST': 
-      return {...state, state.posts.filter(post => post !== action.payload)};
+      return {...state, state.posts.filter(post => post.id !== action.payload)};
     default: return state;
   }
 }
