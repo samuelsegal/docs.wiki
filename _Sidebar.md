@@ -7,6 +7,7 @@
 * Technologies / Languages:  
     *  [[TypeScript | TypeScript]]  
     *  [[Redux | Redux]]  
+    *  [[Lodash | Lodash]]   
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
     *  Data   
