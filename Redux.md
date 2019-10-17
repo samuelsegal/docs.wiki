@@ -30,3 +30,9 @@ export const fetchPosts = () => async dispatch => {
   dispatch({ type: 'FETCH_POSTS', payload: response.data });
 };
 ```  
+
+## Reducers  
+* Must return a value. anything other than undefined. 
+* Produces state or data to be used inside of your app using only previous state and the action.
+* Must not reach out 'out of itself' to decide what value to return.
+* Must not mutate its input state arg.    
