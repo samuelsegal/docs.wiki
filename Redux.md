@@ -37,5 +37,18 @@ export const fetchPosts = () => async dispatch => {
 * Must not reach out 'out of itself' to decide what value to return.
 * Must not mutate its input state arg.    
 
+#### Typical Reducer example: 
+```
+export default (state = [], action.payload) => {
+  switch(action.type){
+    case 'FETCH_POSTS': 
+      return [...state, action.payload];
+    case 'DELETE_POST': 
+      return state.posts.filter(post => post !== action.payload);
+    default: return state;
+  }
+}
+```
+
 ### References
 * https://github.com/reduxjs/redux  
