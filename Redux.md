@@ -42,9 +42,9 @@ export const fetchPosts = () => async dispatch => {
 export default (state = [], action.payload) => {
   switch(action.type){
     case 'FETCH_POSTS': 
-      return [...state, action.payload];
+      return {...state, action.payload};
     case 'DELETE_POST': 
-      return state.posts.filter(post => post !== action.payload);
+      return {...state, state.posts.filter(post => post !== action.payload)};
     default: return state;
   }
 }
