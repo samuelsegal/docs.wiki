@@ -33,3 +33,14 @@
 
 ### Absolute Path configuration  
 * create .env file in root dir and add ```NODE_PATH=src/```  
+* for type script add the following to tsconfig.json  
+```
+{
+  "compilerOptions": {
+    "baseUrl": "src"
+  },
+  "include": [
+    "src"
+  ]
+}
+```
