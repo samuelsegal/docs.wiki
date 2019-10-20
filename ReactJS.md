@@ -26,7 +26,8 @@
 * Intercepts actions before they are sent to the reducer  
 
 ## Hooks  
-* makes state available to functional components, otherwise functions components have no state.   
+* makes state available to functional components, otherwise functions components have no state.  
+* provides access to lifecycle methods.  
 
 ## Random Notes 
  - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
