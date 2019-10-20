@@ -26,6 +26,7 @@
 * Intercepts actions before they are sent to the reducer  
 
 ## Hooks  
+* Provides a system to harbor reusable logic amongst functional components.  
 * makes state available to functional components, otherwise functions components have no state.  
 * provides access to lifecycle methods.  
 
