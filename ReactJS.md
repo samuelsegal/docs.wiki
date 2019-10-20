@@ -32,7 +32,29 @@
 
 #### Hooks made available from react hook system
 * useState - allows a functional component to use component-level state.  
-* useEffect - allows a functionalcomponent to use life-cycle methods.  
+* useEffect - allows a functional component to use life-cycle methods.  
+```
+/** 
+* Below is similar to componentDidUpdate and ComponentDidMount. 
+* The resource is a prop, passing the prop as second parameter is similar 
+* to using `prevProps` to compare with updated prop. This is required to 
+* avoid endless loop of re-rendering
+*/
+
+const [resource, setResources] = useState('resource');
+useEffect(() = {
+    const res = fetchResource(resource);
+    setResources(resource);
+}, [resource]
+
+// Same as 
+componentDidUpdate(prevProps){
+  if(prevProps.resource !== props.resource){
+    const res = fetchResource(props.resource);
+    setState({resource: res});
+  }
+}
+``` 
 * useContext - allows a functional component to use the context system.  
 * useRef - allows a functional component to use the rtef system.  
 * useReducer - allows a functional component to store data through a reducer.  
