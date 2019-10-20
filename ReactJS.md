@@ -88,7 +88,9 @@ const userResources = resource => {
     })(resource);
 
   }, [resource]);
-}
+  return resources;
+};
+export default useResources;
 ```
 
 * useContext - allows a functional component to use the context system.  
