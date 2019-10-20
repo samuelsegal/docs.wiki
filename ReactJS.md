@@ -30,6 +30,13 @@
 * makes state available to functional components, otherwise functions components have no state.  
 * provides access to lifecycle methods.  
 
+#### Hooks made available from react hook system
+* useState - allows a functional component to use component-level state.  
+* useEffect - allows a functionalcomponent to use life-cycle methods.  
+* useContext - allows a functional component to use the context system.  
+* useRef - allows a functional component to use the rtef system.  
+* useReducer - allows a functional component to store data through a reducer.  
+
 ## Random Notes 
  - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
 
