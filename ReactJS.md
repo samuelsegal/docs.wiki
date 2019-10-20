@@ -27,6 +27,7 @@
 
 ## Hooks  
 * Provides a system to harbor reusable logic amongst functional components.  
+  
 * makes state available to functional components, otherwise functions components have no state.  
 * provides access to lifecycle methods.  
 
@@ -72,6 +73,24 @@ componentDidUpdate(prevProps){
   }
 }
 ``` 
+
+#### To make this into a reusable function, seperate it out to its own file.
+```
+import {useState, useEffect} from 'react';
+import axios from 'axios'
+const userResources = resource => {
+  const [resources, setResources] = useState([]);
+  useEffect(() = {
+    //Or it can be declared here is an IIFE
+    (async resource => {
+      const res = await axios.get(''posts');
+      setResources(res.data);
+    })(resource);
+
+  }, [resource]);
+}
+```
+
 * useContext - allows a functional component to use the context system.  
 * useRef - allows a functional component to use the rtef system.  
 * useReducer - allows a functional component to store data through a reducer.  
