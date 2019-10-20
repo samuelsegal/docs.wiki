@@ -40,24 +40,43 @@
 * to using `prevProps` to compare with updated prop. This is required to 
 * avoid endless loop of re-rendering
 */
-
 const [resource, setResources] = useState('resource');
-useEffect(() = {
-    const res = fetchResource(resource);
-    setResources(resource);
-}, [resource]
 
-// Same as 
+async fetchResource = resource => {
+  const res = await axios.get(''posts');
+  setResources(res.data);
+}
+
+useEffect(() = {
+    //RULE: fetchResource must be as separate function as it makes an async / await call.
+    fetchResource(resource); 
+
+    //Or it can be declared here is an IIFE
+    (async resource => {
+      const res = await axios.get(''posts');
+      setResources(res.data);
+    })(resource);
+
+}, [resource]);
+```
+
+#### Same as 
+```
+async fetchResource = resource => {
+  const res = await axios.get(''posts');
+  this.setData(res.data);
+}
 componentDidUpdate(prevProps){
-  if(prevProps.resource !== props.resource){
-    const res = fetchResource(props.resource);
-    setState({resource: res});
+  if(prevProps.resource !== props.resource){    
+    fetchResource(props.resource);
   }
 }
 ``` 
 * useContext - allows a functional component to use the context system.  
 * useRef - allows a functional component to use the rtef system.  
 * useReducer - allows a functional component to store data through a reducer.  
+
+Note: async methods must not be called directly in useEffect, they must be a separate function  that is called.  
 
 ## Random Notes 
  - Prefer ```npx create-react-app app``` in place of npm global install of create-react-app app. npx provides the latest libraries and is less like to have dependency conflicts.  
