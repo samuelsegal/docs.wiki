@@ -55,4 +55,6 @@
 * Platforms / Servers  
     *  [[AWS | AWS]]  
     *  [[Tomcat | Tomcat]]  
+    *  [[nginx | nginx]]  
+
 
