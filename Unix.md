@@ -1,4 +1,6 @@
 ### Commands  
+* Search all files in given dir for content  
+  * ```grep -r 'what-to-search-for' /directory-to-search```  
 * Add path to environment variable $PATH  
   * `sudo vim /etc/paths`  
 * Sort the ls command
