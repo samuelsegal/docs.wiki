@@ -12,7 +12,7 @@ Containers contain / execute / manage processes that talk to specified areas of 
 * ```docker start $CONTAINER```  - starts a docker container  
 * ```docker inspect $CONTAINER``` - shows details about container, works with image / container ids / names  
 * ```docker logs $CONTAINER -f``` - tails container logs  
-* ```docker system prune``` - removes all stopped containers  
+* ```docker system prune``` - removes all stopped containers as well as dangling images, networks and all build cache
 
 ## Connecting to MySQL running on Docker  
 
