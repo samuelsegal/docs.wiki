@@ -1,3 +1,6 @@
+## Docker-compose  
+* ```docker-compose up --build``` -=  builds and runs docker-compose.yml file in same directory.  
+
 ## Docker  
 * ```systemctl start docker``` - start docker  
 * ```docker ps -a``` - list all docker containers   
