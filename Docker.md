@@ -1,7 +1,12 @@
 ## Docker-compose  
-* ```docker-compose up --build``` -=  builds and runs docker-compose.yml file in same directory.  
+* ```docker-compose up --build``` -  builds and runs docker-compose.yml file in same directory.  
 
 ## Docker  
+<p>
+Docker is a Linux virtual machine that utilizes names spaces and control groups for managing containers.
+Containers contain / execute / manage processes that talk to specified areas of hardware as configured.
+</p>  
+
 * ```systemctl start docker``` - start docker  
 * ```docker ps -a``` - list all docker containers   
 * ```docker start $CONTAINER```  - starts a docker container  
