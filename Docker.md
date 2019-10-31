@@ -64,7 +64,7 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 * ```docker rmi $(docker images -q -f dangling=true``` - Delete untagged ( dangling) images  
 * ```docker rmi $(docker images -q)```  
 * ```docker volume rm $(docker volume ls -f dangling=true -q)``` - Remove dangling volumes  
-* ```docker exec -it containerid /bin/bash``` - get inside  
+* ```docker exec -it containerid $CMD``` - executes the command in the container, the -i cause access to go straight to STDIN of given CMD. The -t makes it pretty, so we see the processes usual terminal behavior 
 * ``` sudo npm install -g goinside```   then   ```goinside docker_container_name```  
 * ```sudo docker run -i -t ubuntu:latest /bin/bash```  
 
