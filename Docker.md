@@ -6,6 +6,9 @@
 Docker is a Linux virtual machine that utilizes names spaces and control groups for managing containers.
 Containers contain / execute / manage processes that talk to specified areas of hardware as configured.
 </p>  
+ 
+#### Docker tag Etiquette 
+```docker build -t $id/$repo_name:version``` 
 
 * ```systemctl start docker``` - start docker  
 * ```docker ps -a``` - list all docker containers   
