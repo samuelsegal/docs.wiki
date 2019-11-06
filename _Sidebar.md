@@ -5,6 +5,7 @@
 * [Math](Math)  
 
 * Technologies / Languages:  
+    *  [[Javascript | Javascript]]  
     *  [[TypeScript | TypeScript]]  
     *  [[Redux | Redux]]  
     *  [[Lodash | Lodash]]   
