@@ -30,3 +30,6 @@ There are five optional flags. They can be used separately or together and are p
   (?:x) — Non-capturing Parenthesis: Matches x and does not remembers it.  
   x(?=y) — Lookahead: Matches x only if it is followed by y.  
 ```
+
+### References:  
+* https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions
