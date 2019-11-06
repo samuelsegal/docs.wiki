@@ -9,6 +9,7 @@
     *  [[TypeScript | TypeScript]]  
     *  [[Redux | Redux]]  
     *  [[Lodash | Lodash]]   
+    *  [[Regex | Regex]]  
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
     *  Data   
