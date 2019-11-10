@@ -40,7 +40,63 @@ class LinkedList {
 # Trees  
 A Node is an object that has a data property and array of children nodes. A Tree typically is an object that contains a Root Node.  
 ```
+class Node {
+	constructor(data) {
+		this.data = data;
+		this.children = [];
+	}
+	add(data) {
+		const node = new Node(data);
+		this.children.push(node);
+	}
+	remove(data) {
+		this.children = this.children.filter(node => node.data !== data);
+	}
+}
 
+class Tree {
+	constructor() {
+		this.root = null;
+	}
+	/**
+	 * Bread First Traversal
+	 * @param {Fucntion} fn - functino to apply to each node
+	 */
+	traverseBF(fn) {
+		let arr = [this.root];
+		while (arr.length) {
+			const node = arr.shift();
+
+			//Use spread operator to push each node of the child as an individual child 
+                        //rather than pushing children as an array.
+			//Similar to if we looped through the children array and added each child to the arr.
+			
+                        arr.push(...node.children);
+                        
+			//apply the given function to this node.
+			fn(node);
+		}
+	}
+	/**
+	 * Depth First Traversal
+	 * @param {Function} fn - Function apply to each node
+	 */
+	traverseDF(fn) {
+		let arr = [this.root];
+		while (arr.length) {
+			const node = arr.shift();
+
+			//Use spread operator to unshift each node of children to beginning of array of the child 
+                        //as an individual child rather than unshifting children as an array.
+			//Similar to if we looped through the children array and added each child to the arr.
+			
+                        arr.unshift(...node.children);
+			
+                        //apply the given function to this node.
+			fn(node);
+		}
+	}
+}
 ``` 
 ### Tree Traversal  
 #### Breadth First Traversal
