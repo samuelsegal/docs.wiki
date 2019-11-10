@@ -5,6 +5,7 @@
 * [Math](Math)  
 
 * Technologies / Languages:  
+    *  [[DataStructures | DataStructures]]  
     *  [[Javascript | Javascript]]  
     *  [[TypeScript | TypeScript]]  
     *  [[Redux | Redux]]  
