@@ -38,6 +38,10 @@ class LinkedList {
 }
 ```  
 # Trees  
+A Node is an object that has a data property and array of children nodes. A Tree typically is an object that contains a Root Node.  
+```
+
+``` 
 ### Tree Traversal  
 #### Breadth First Traversal
 * Traverse left to right from the top row to the bottom row.
