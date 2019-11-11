@@ -73,11 +73,6 @@ class Tree {
 		let arr = [this.root];
 		while (arr.length) {
 			const node = arr.shift();
-
-			//Use spread operator to push each node of the child as an individual child 
-                        //rather than pushing children as an array.
-			//Similar to if we looped through the children array and added each child to the arr.
-			
                         arr.push(...node.children);
                         
 			//apply the given function to this node.
@@ -91,12 +86,7 @@ class Tree {
 	traverseDF(fn) {
 		let arr = [this.root];
 		while (arr.length) {
-			const node = arr.shift();
-
-			//Use spread operator to unshift each node of children to beginning of array of the child 
-                        //as an individual child rather than unshifting children as an array.
-			//Similar to if we looped through the children array and added each child to the arr.
-			
+			const node = arr.shift();	
                         arr.unshift(...node.children);
 			
                         //apply the given function to this node.
@@ -105,11 +95,21 @@ class Tree {
 	}
 }
 ``` 
+
+### Binary Trees  
+* Full Binary Tree - every tree has 0 or 2 nodes.  
+* Perfect Binary Tree - Every child has both a mother and a father.  
+* Balanced Binary Tree - Minimum possible height or depth.    
+
 ### Tree Traversal  
 #### Breadth First Traversal
 * Traverse left to right from the top row to the bottom row.
 #### Depth First Traversal  
 * Traverse Top to bottom left to right  
+
+
+# Graphs
+* A set of vertices and edges representing a domain wqed want to search or traverse.  
 
 ### References  
 * https://visualgo.net/en  
