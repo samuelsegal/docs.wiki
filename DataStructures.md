@@ -38,6 +38,13 @@ class LinkedList {
 }
 ```  
 # Trees  
+```
+           Top 
+           / \
+     ChildA  ChildB
+          \    \
+        ChildD  ChildF
+```  
 A Node is an object that has a data property and array of children nodes. A Tree typically is an object that contains a Root Node.  
 ```
 class Node {
