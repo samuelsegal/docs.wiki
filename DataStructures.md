@@ -109,7 +109,7 @@ class Tree {
 
 
 # Graphs
-* A set of vertices and edges representing a domain wqed want to search or traverse.  
+* A set of vertices and edges representing a domain we'd want to search or traverse.  
 
 ### References  
 * https://visualgo.net/en  
