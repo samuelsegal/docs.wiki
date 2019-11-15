@@ -111,6 +111,7 @@ class Tree {
 # Graphs
 * An ordered pair of a  set of vertices and a set of edges representing a domain we'd want to search or traverse.  
   - Graph = (Vertices, Edges)  
+  - Edges can be uni-directional and/or bi-directional
 #### Graph Data Structures
 * Edge Lists  
   - Array of edges (point->point) i.e. [[0,1],[1,2],[2,3][3,0]]
