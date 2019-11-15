@@ -133,7 +133,11 @@ class Tree {
 * DFS - Depth First Search 
   - Follow one node to the end in one direction to the end without checking all neighbors.  
   - PathFinding, Unique solutions, Cycle detection.  
-  - 
+
+#### AVL Tree  
+* Balances a skewed tree - If a tree is higher on onside then the other, we rotate accordingly.  
+* Named after inventors Adelson-Velsky and Landis  
+* Red / Black tree is an AVL tree, however it does not rotate on every modification of tree. THis is so we do not adjust on all insert/delete ops.
 
 ### References  
 * https://visualgo.net/en  
