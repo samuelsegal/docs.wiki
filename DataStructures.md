@@ -109,7 +109,20 @@ class Tree {
 
 
 # Graphs
-* A set of vertices and edges representing a domain we'd want to search or traverse.  
+* An ordered pair of a  set of vertices and a set of edges representing a domain we'd want to search or traverse.  
+  - Graph = (Vertices, Edges)  
+#### Graph Data Structures
+* Edge Lists  
+  - Array of edges (point->point) i.e. [[0,1],[1,2],[2,3][3,0]]
+  - O(n) search
+* Adjacency Matrix   
+  - A matrix of 0's and 1's. Put the 1 on connecting points, otherwise it's a 0.  
+  - O(1) lookup.  
+  - Not space efficient, due to all the 0's where points do not connect.
+* Adjacency Lists   
+  - Store all connecting neighbors of a point in an array of arrays
+  - i.e. 0->4, 0->1, 4->3, 3->1 = [0,[1,4]], [4,[3]], [3,[1]], [1,[0]]  
+  - Fastest lookup, easy to find neighbors.  
 
 ### References  
 * https://visualgo.net/en  
