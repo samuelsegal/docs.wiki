@@ -125,7 +125,7 @@ class Tree {
   - i.e. 0->4, 0->1, 4->3, 3->1 = [0,[1,4]], [4,[3]], [3,[1]], [1,[0]]  
   - Fastest lookup, easy to find neighbors.  
 
-#### Searching Graphs  
+### Searching Graphs  
 * BFS - Breadth First Search  
   - Start in middle and expand out - Finding nearest neighbor  
   - Social graphs, recommendations, nearest neighbors  
@@ -134,10 +134,16 @@ class Tree {
   - Follow one node to the end in one direction to the end without checking all neighbors.  
   - PathFinding, Unique solutions, Cycle detection.  
 
+### Self Balancing Binary Search Trees
 #### AVL Tree  
 * Balances a skewed tree - If a tree is higher on onside then the other, we rotate accordingly.  
 * Named after inventors Adelson-Velsky and Landis  
-* Red / Black tree is an AVL tree, however it does not rotate on every modification of tree. THis is so we do not adjust on all insert/delete ops.
+
+#### Red-Black Tree  
+* AVL tree, however it does not rotate on every modification of tree. THis is so we do not adjust on all insert/delete ops. Can be more performant in cases where there is a large amount of insert/deletes.
+* Every node is either red or black.  
+* Root of tree is always black. No 2 adjacent nodes can be red.
+* Every path from top to bottom has to have same number of black nodes.
 
 ### References  
 * https://visualgo.net/en  
