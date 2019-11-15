@@ -125,5 +125,15 @@ class Tree {
   - i.e. 0->4, 0->1, 4->3, 3->1 = [0,[1,4]], [4,[3]], [3,[1]], [1,[0]]  
   - Fastest lookup, easy to find neighbors.  
 
+#### Searching Graphs  
+* BFS - Breadth First Search  
+  - Start in middle and expand out - Finding nearest neighbor  
+  - Social graphs, recommendations, nearest neighbors  
+  - Basically start with one node and add it to a FIFO queue. Then add all its neighbors to the queue, then dequeue one from queue and add all its neighbors, the dequeue again  over and over till all have been visited.  
+* DFS - Depth First Search 
+  - Follow one node to the end in one direction to the end without checking all neighbors.  
+  - PathFinding, Unique solutions, Cycle detection.  
+  - 
+
 ### References  
 * https://visualgo.net/en  
