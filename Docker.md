@@ -1,5 +1,7 @@
 ## Docker-compose  
 * ```docker-compose up --build``` -  builds and runs docker-compose.yml file in same directory.  
+* ```docker-compose up -d --no-deps``` - starts any stopped services.  
+* ```docker-compose build service``` - rebuilds service.  
 
 ## Docker  
 <p>
