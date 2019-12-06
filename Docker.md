@@ -2,6 +2,7 @@
 * ```docker-compose up --build``` -  builds and runs docker-compose.yml file in same directory.  
 * ```docker-compose up -d --no-deps``` - starts any stopped services.  
 * ```docker-compose build service``` - rebuilds service.  
+* ```docker-compose ps``` - displays containers status in relation to docker-compose.yml file of pwd.  
 
 ## Docker  
 <p>
@@ -18,6 +19,7 @@ Containers contain / execute / manage processes that talk to specified areas of 
 * ```docker inspect $CONTAINER``` - shows details about container, works with image / container ids / names  
 * ```docker logs $CONTAINER -f``` - tails container logs  
 * ```docker system prune``` - removes all stopped containers as well as dangling images, networks and all build cache
+* ```docker tag d96e9bd6373f user/image-name:latest``` - renames image.  
 
 ## Connecting to MySQL running on Docker  
 
