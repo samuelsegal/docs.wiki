@@ -1,3 +1,5 @@
+# 🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢 
+
 ## Docker-compose  
 * ```docker-compose up --build``` -  builds and runs docker-compose.yml file in same directory.  
 * ```docker-compose up -d --no-deps``` - starts any stopped services.  
@@ -74,6 +76,13 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 * ```docker exec -it containerid $CMD``` - executes the command in the container, the -i cause access to go straight to STDIN of given CMD. The -t makes it pretty, so we see the processes usual terminal behavior 
 * ``` sudo npm install -g goinside```   then   ```goinside docker_container_name```  
 * ```sudo docker run -i -t ubuntu:latest /bin/bash```  
+
+### Push to docker hub  
+```
+docker commit -m "pushing new build" -a "NAME" test-web-server USER/test-web-server:latest
+docker login
+docker push USER/test-web-server
+```  
 
 ## Tags  
 * [registryhost/username/name:tag]  
