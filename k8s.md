@@ -5,6 +5,7 @@
 * ```kubectl get pods|services|deployments|etc...``` - displays pods|services|deployments|etc... running with some info.  
 * ```kubectl delete -f >config-file>``` - deletes configuration file and all it configures  
 * ```kubectl describe deployment example-deployment``` - displays detailed info of object  
+* ```kubectl set image <object_type>/<object_name> <container_name> = <new_image_to_use> - updates the deployed image to the version specified that is checked into docker hub. This is an imperative solution to getting k8s to update with latest build from docker hub.  
 ### minikube
 * ```minikube start``` - starts k8s.  
 * ```minikube ip``` - get ip of the vm hosting k8s.  
