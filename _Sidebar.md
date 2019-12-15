@@ -36,7 +36,8 @@
 * Dev Ops / Administrative   
     * [[Unix | Unix]]  
     * [[Docker | Docker]]  
-    * [[Gradle | Gradle]]  
+    * [[Gradle | Gradle]] 
+    * [[k8s | k8s]]   
 
 ***  
 
