@@ -79,6 +79,8 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 
 ### Push to docker hub  
 ```
+docker build -t test-web-server .
+docker run --name test-web-server USER/test-web-server
 docker commit -m "pushing new build" -a "NAME" test-web-server USER/test-web-server:latest
 docker login
 docker push USER/test-web-server
