@@ -1,4 +1,4 @@
-# Math  
+# 🤓🤓🤓🤓   
 
 ## Logarithm's 
 * The logarithm of a number roughly measures the number of times you can divide that number by 2 before you get a value that's <= 1.  
@@ -17,4 +17,4 @@
 * O(nlog n)  
 * O(n2)   
 
-## Comple4
+
