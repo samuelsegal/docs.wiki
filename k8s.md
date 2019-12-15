@@ -2,7 +2,7 @@
 ## Cheat Sheet  
 ### kubectl  
 * ```kubectl apply -f example-pod.yaml``` - adds or updates pod defined in example-pod.yaml
-* ```kubectl get pods|service|deployments``` - displays pods running with some info.  
+* ```kubectl get pods|services|deployments|etc...``` - displays pods|services|deployments|etc... running with some info.  
 * ```kubectl delete -f >config-file>``` - deletes configuration file and all it configures
 
 ### minikube
