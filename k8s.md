@@ -5,6 +5,9 @@
 * ```kubectl get pods|services|deployments|etc...``` - displays pods|services|deployments|etc... running with some info.  
 * ```kubectl delete -f >config-file>``` - deletes configuration file and all it configures  
 * ```kubectl describe deployment example-deployment``` - displays detailed info of object  
+* ```kubectl logs pod-with-interesting-logs``` - view logs of given pod.  
+
+#### get latest image from docker into k8s  
 * ```kubectl set image <object_type>/<object_name> <container_name>=<new_image_to_use>``` - updates the deployed image to the version specified that is checked into docker hub. This is an imperative solution to getting k8s to update with latest build from docker hub.  
 * ```kubectl set image deployment/client-deployment client=samuelsegal/multi-client:v1``` - example of telling k8s to updateclient-deplyment with the version tagged as v1.
 ### minikube
