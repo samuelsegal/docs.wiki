@@ -2,7 +2,8 @@
 ## Cheat Sheet  
 ### kubectl  
 * ```kubectl apply -f example-pod.yaml``` - adds or updates pod defined in example-pod.yaml
-* ```kubectl get pods|services|deployments|etc...``` - displays pods|services|deployments|etc... running with some info.  
+* ```kubectl api-resources``` - retrieves list of all resour ces we can also get using get, like in next command.
+* ```kubectl get pods|services|deployments|pv <Any resource found using kubectl api-resources>``` - displays pods|services|deployments|pv running with some info.  
 * ```kubectl delete -f >config-file>``` - deletes configuration file and all it configures  
 * ```kubectl describe deployment example-deployment``` - displays detailed info of object  
 * ```kubectl logs pod-with-interesting-logs``` - view logs of given pod.  
