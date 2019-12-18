@@ -11,6 +11,13 @@
 #### get latest image from docker into k8s  
 * ```kubectl set image <object_type>/<object_name> <container_name>=<new_image_to_use>``` - updates the deployed image to the version specified that is checked into docker hub. This is an imperative solution to getting k8s to update with latest build from docker hub.  
 * ```kubectl set image deployment/client-deployment client=samuelsegal/multi-client:v1``` - example of telling k8s to updateclient-deplyment with the version tagged as v1.
+
+#### Secrets - storing passwords / private keys / etc..
+* ```kubectl create secret generic <secret_name> --from-literal``` - passwords / keys /etc...
+* ```kubectl create secret docker-registry <secret_name> --from-literal``` -  authentication for docker registry.
+* ```kubectl create secret tls <secret_name> --from-literal``` - keys for https setup.
+ 
+
 ### minikube
 * ```minikube start``` - starts k8s.  
 * ```minikube ip``` - get ip of the vm hosting k8s.  
