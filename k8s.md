@@ -13,9 +13,9 @@
 * ```kubectl set image deployment/client-deployment client=samuelsegal/multi-client:v1``` - example of telling k8s to updateclient-deplyment with the version tagged as v1.
 
 #### Secrets - storing passwords / private keys / etc..
-* ```kubectl create secret generic <secret_name> --from-literal``` - passwords / keys /etc...
-* ```kubectl create secret docker-registry <secret_name> --from-literal``` -  authentication for docker registry.
-* ```kubectl create secret tls <secret_name> --from-literal``` - keys for https setup.
+* ```kubectl create secret generic <secret_name> --from-literal key=value``` - passwords / keys /etc...
+* ```kubectl create secret docker-registry <secret_name> --from-literal key=value``` -  authentication for docker registry.
+* ```kubectl create secret tls <secret_name> --from-literal key=value``` - keys for https setup.
  
 
 ### minikube
