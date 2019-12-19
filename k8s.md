@@ -21,6 +21,7 @@
 ### minikube
 * ```minikube start``` - starts k8s.  
 * ```minikube ip``` - get ip of the vm hosting k8s.  
+* ```minikube dashboard``` - runs dashboard application for k8s management.  
 
 ### Ingress Controllers
 #### Installation  - https://kubernetes.github.io/ingress-nginx/deploy/  
