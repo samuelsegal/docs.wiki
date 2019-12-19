@@ -23,6 +23,6 @@
 * ```minikube ip``` - get ip of the vm hosting k8s.  
 
 ### Ingress Controllers
-## Installation  - https://kubernetes.github.io/ingress-nginx/deploy/  
+#### Installation  - https://kubernetes.github.io/ingress-nginx/deploy/  
 * ```kubectl apply -f https://raw.githubusercontent.com/kubernetes/ingress-nginx/master/deploy/static/mandatory.yaml``` - mandatory command
 * ```minikube addons enable ingress``` - for minikube
