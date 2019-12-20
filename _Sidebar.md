@@ -31,6 +31,7 @@
   * [[SpringSecurity | SpringSecurity ]]  
   * [[JWT | JWT ]]  
   * [[CORS | CORS]]  
+
 ***  
 
 * Dev Ops / Administrative   
@@ -38,6 +39,7 @@
     * [[Docker | Docker]]  
     * [[Gradle | Gradle]] 
     * [[k8s | k8s]]   
+    * [[basic | basic]]  
 
 ***  
 
