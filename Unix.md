@@ -66,6 +66,9 @@
   *  ```lsof -i :port -S```   
 * Using fkill ```npm install fkill```  we can kill processes running on a specific port using :  
   *  ```fkill :8080```  
+* ```route -n get default``` - get gateway.  
+
+
 
 **Mac**  
 * Turn screen off while keeping computer on  
