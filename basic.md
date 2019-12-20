@@ -1,2 +1,0 @@
-#### References  
-* https://whatismyipaddress.com/
