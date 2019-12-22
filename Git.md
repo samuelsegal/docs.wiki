@@ -3,6 +3,9 @@
 * ```git diff HEAD  --name-only``` - lists uncommitted files  
 * ```git status```  - displays current status  
 * ```gitk``` - git tool kit  
+* ```git rev-parse HEAD``` displays SHA for current commit.  
+* ```git log``` - dispays details including SHA's for all commits.  
+
 ***
 ### Branching  
 * ```git branch -a``` - returns alit of all available branches, local and remote.  
