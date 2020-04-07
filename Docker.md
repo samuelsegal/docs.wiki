@@ -67,6 +67,7 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 * ```docker images -q --no-trunc``` - shows full key for each image  
 * ```docker run -p 27017:27017 -v /Users/samuelsegal/dev/docker/data/mongo:/data/db -d mongo```  
 * ```docker run -d --hostname samo-rabbit --name sam-rabbit -p 8080:15672 -p 5671:5671 -p 5672:5672 rabbitmq:3-management```  
+* ```docker rm $(docker ps -a -q -f status=exited)``` - deletes a stopped and exited containers  
 * ```docker rm $(docker ps -a -q)``` - Delete all stopped containers  
 * ```docker kill $(docker ps -q)``` - Kill all running processes  
 * ```docker rmi $IMAGE_NAME``` - Delete an image  
