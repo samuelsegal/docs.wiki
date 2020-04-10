@@ -53,6 +53,10 @@
 **HomeBrew**  
 * List all installed Homebrew packages  
   * ```brew list```  
+* Search brew for packages 
+  * ```brew search package-name```
+* Upgrade package
+  * ```brew upgrade package-to-upgrade```
 
 **Vim**   
 * Select Rectangular block of code for copy / cut / paste  
