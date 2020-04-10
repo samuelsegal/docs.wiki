@@ -82,7 +82,14 @@
   * ctl -> shift -> power button  
 * Snip Tool for screen shots  
   * Simply click ```⌘ -> ⇧ -> 5``` or Command->Shift->5  
-  
+
+* Find large files and items in all versions of Mac OS X:
+  * From the Mac OS Desktop, open any new Finder window
+  * Hit Command+F to bring up Search
+  * Click on “Kind” filter and select “Other”, then select “File Size” from the attribute list
+  * Click on the second filter and choose “is greater than”
+  * In the third space, enter the size to search for anything greater than (ex: 100) and choose either MB or GB as the final filter  
+
 **Typing emojies**  
 * Enter the following to bring up an emoji selection tool in any editor  
   * `Cmd Ctrl Spacebar` 
