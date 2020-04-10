@@ -48,7 +48,11 @@
 * Use back ticks to return results of a command inside a command   
   * to open every java file in vim:  vim \`locate *.java\`
   * same thing though in split window:  vim -o \`locate.java\`   
-   
+
+**HomeBrew**  
+* List all installed Homebrew packages  
+  * ```brew list```  
+
 **Vim**   
 * Select Rectangular block of code for copy / cut / paste  
   * `ctl -> v`
