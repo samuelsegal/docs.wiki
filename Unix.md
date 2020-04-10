@@ -51,8 +51,11 @@
   * same thing though in split window:  vim -o \`locate.java\`   
 
 **HomeBrew**  
+* ```brew --help```
+* ```brew command --help```
 * List all installed Homebrew packages  
   * ```brew list```  
+  * ```brew list --versions``` - shows versions
 * Search brew for packages 
   * ```brew search package-name```
 * Upgrade package
