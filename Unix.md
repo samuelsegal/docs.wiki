@@ -9,6 +9,7 @@
 * Sort the ls command
   * `ls -l | sort -k 4` sorts by 4th field in list table  
   * `ls -lt` sorts by date  
+  * `ls -halt` sorts by date and print human readable file sizes   
 * Count the number of files in a directory  
   * `ls -l /directory/to/count | egrep -c '^-'`  
 * List or find all files in a directory and its subdirectories  
