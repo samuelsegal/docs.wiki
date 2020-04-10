@@ -1,6 +1,7 @@
 ### Commands  
 * View size of files or directories  
   * ```du -sh /usr/name/dir/or-file```  
+  * ```du -sh /dir/*``` - lists size of all files in the directory  
 * Search all files in given dir for content  
   * ```grep -r 'what-to-search-for' /directory-to-search```  
 * Add path to environment variable $PATH  
