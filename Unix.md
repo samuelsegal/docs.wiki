@@ -1,4 +1,6 @@
 ### Commands  
+* View size of files or directories  
+  * ```du -sh /usr/name/dir/or-file```  
 * Search all files in given dir for content  
   * ```grep -r 'what-to-search-for' /directory-to-search```  
 * Add path to environment variable $PATH  
@@ -43,7 +45,7 @@
 ***  
 **Command Substitution**  
 * Use back ticks to return results of a command inside a command   
-  * to open every java file in vim:  vim \`locate *.java\
+  * to open every java file in vim:  vim \`locate *.java\`
   * same thing though in split window:  vim -o \`locate.java\`   
    
 **Vim**   
