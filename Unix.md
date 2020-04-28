@@ -43,6 +43,11 @@
   * ```nohup```  - no hangup   
 * search file content  
   * ```find . -name '*.js' -print | xargs grep reverse``` - searches current dir for all javascript files that contain the word reverse  
+  * ```hostinfo``` - get host info
+  * ```system_profiler``` - get details about this machine
+  * ```hostname``` - get computer name
+
+
 
 ***  
 **Command Substitution**  
