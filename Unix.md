@@ -1,5 +1,7 @@
 ### Helpful System information commands
-  * ```top``` - View process info realtime
+  * #### top:
+    * ```top -o -cpu``` - View process info realtime sorted by cpu usage. -o sorts. the -cpu displays in descending order 
+    * ```top -o +cpu_me``` would be ascending by cpu_me value.
   * ##### sysctl:
     * ```sysctl -a``` - list all the system variables you can view
     * ```sysctl vm.swapusage``` - view value for variable swapusage
