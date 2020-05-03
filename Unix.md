@@ -1,7 +1,9 @@
 ### Helpful System information commands
-  * #### Mac:
+  * ##### top: view process info realtime
+  * ##### sysctl:
     * ```sysctl -a``` - list all the system variables you can view
     * ```sysctl vm.swapusage``` - view value for variable swapusage
+  * #### sw_vers: display os version
 
 ### Commands  
 * View size of files or directories  
