@@ -8,8 +8,15 @@
   * ```sw_vers``` - display os version
   * ```systemsetup``` - Command-line access to the generalsettings normally accessed by the System Preferences GUI app
   * ```networksetup help``` - List all networksetup commands for access to network info
+  * ```system_profiler```: 
+       <p>Reports on the hardware and software configuration of the system.  It can generate plain text reports or XML reports which can be opened with System Information.appProgress and error messages are printed to stderr while actual report data is printed to stdout. Redirect stderr to /dev/null to suppress progress and error messages.</p>
+  * ```vmstat 5``` or ```vm_stat 5``` for mac:
+      <p>displays Mach virtual memory statistics.  If the optional interval is specified, then vm_stat will display the statistics every interval seconds.  In this case, each line of output displays
+     the change in each statistic (an interval count of 1 displays the values per second).  However, the first line of output following each banner displays the system-wide totals for each statistic.  If a
+     count is provided, the command will terminate after count intervals.</p> 
 
 ### Commands  
+
 * View size of files or directories  
   * ```du -sh /usr/name/dir/or-file```  
   * ```du -sh /dir/*``` - lists size of all files in the directory  
