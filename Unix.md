@@ -1,3 +1,8 @@
+### Helpful System information commands
+  * #### Mac:
+    * ```sysctl -a``` - list all the system variables you can view
+    * ```sysctl vm.swapusage``` - view value for variable swapusage
+
 ### Commands  
 * View size of files or directories  
   * ```du -sh /usr/name/dir/or-file```  
