@@ -1,5 +1,6 @@
 ### Helpful System information commands
-  * #### ```top```:
+  * #### ```top``` or ```htop`` for interactive:
+    * ```htop``` - interactive realtime analysis of processes. clickable, sortable, very nice.
     * ```top -o -cpu``` - View process info realtime sorted by cpu usage. -o sorts. the -cpu displays in descending order 
     * ```top -o +cpu_me``` would be ascending by cpu_me value.
   * #### ```sysctl```:
