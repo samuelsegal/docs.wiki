@@ -1,9 +1,11 @@
 ### Helpful System information commands
-  * ##### top: view process info realtime
+  * ```top``` - View process info realtime
   * ##### sysctl:
     * ```sysctl -a``` - list all the system variables you can view
     * ```sysctl vm.swapusage``` - view value for variable swapusage
-  * #### sw_vers: display os version
+  * ```sw_vers``` - display os version
+  * ```systemsetup``` - Command-line access to the generalsettings normally accessed by the System Preferences GUI app
+  * ```networksetup help``` - List all networksetup commands for access to network info
 
 ### Commands  
 * View size of files or directories  
