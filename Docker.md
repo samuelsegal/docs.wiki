@@ -1,7 +1,7 @@
 # 🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢 
 
 ## Workflow to creating a multi service stack on many nodes
-##### Create many nodes - at least 3
+##### Create many nodes - at least 3, never use even numbers, so next would be 5 not 4
 1) ```docker-machine create node1```
 2) ```docker-machine create node2```
 3) ```docker-machine create node3```
