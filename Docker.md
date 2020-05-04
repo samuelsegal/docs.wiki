@@ -1,7 +1,7 @@
 # 🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢 
 
 ## Workflow to creating a multi service stack on many nodes
-##### Create many nodes - at least 3
+##### Create many nodes - at least 3, always use odd number of managers https://youtu.be/Qsv-q8WbIZY
 1) ```docker-machine create node1```
 2) ```docker-machine create node2```
 3) ```docker-machine create node3```
