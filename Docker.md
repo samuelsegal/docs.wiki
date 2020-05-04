@@ -1,15 +1,15 @@
 # 🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢🚢 
 
 ## Workflow to creating a multi service stack on many nodes
-### Create many nodes - at least 3
+##### Create many nodes - at least 3
 1) ```docker-machine create node1```
 2) ```docker-machine create node2```
 3) ```docker-machine create node3```
 
-### Set you shell environment to use node1 as docker environment
+##### Set you shell environment to use node1 as docker environment
 4) eval $(docker env node1)
 
-### Log into Node 1
+##### Log into Node 1
 5) docker-machine ssh node1
 6) docker swarm init --advertise-addr eth1
 
