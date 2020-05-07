@@ -7,11 +7,21 @@
 3) ```docker-machine create node3```
 
 ##### Set you shell environment to use node1 as docker environment
-4) eval $(docker env node1)
+4) ```eval $(docker env node1)```
 
 ##### Log into Node 1
-5) docker-machine ssh node1
-6) docker swarm init --advertise-addr eth1
+5) ```docker-machine ssh node1```
+6) ```docker swarm init --advertise-addr eth1```
+7) ```docker swarm join-token manager```
+8) Copy the join command, log out of node1, log into and to node1 and node2 and run the join command
+
+##### Generate yaml via composition
+9) ```docker-compose -f docker-compose.yml -f docker-compose.dev.yml config > dev.yml```
+
+##### Deploy stack
+10) ```docker stack deploy -c dev .yml name-for-stack```
+
+#
 
 ## Docker-compose  
 * ```docker-compose up --build``` -  builds and runs docker-compose.yml file in same directory.  
