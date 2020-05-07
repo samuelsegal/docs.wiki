@@ -21,6 +21,14 @@
      <p>Tcpdump one of the most widely used command-line network packet analyzer or packets sniffer program that is used capture or filter TCP/IP packets that received or transferred on a specific interface over a network. It also provides a option to save captured packages in a file for later analysis.</p>
   * #### ```printenv``` - list all current environment variables
 
+### File Searching
+* grep [options] pattern [files]
+  * ```grep 'closed\|open' /Users/home/samo/file.txt```
+  * ```grep search-term file.txt -c``` - returns count results
+  * ```grep -r "samo" /etc``` - search recursively through all files in a directory
+  * ```find . -name "*.log" | grep -i data``` - finds any json files that have data in the file name
+  * ```netstat -an | grep 22``` - check whats listening on port 22
+
 ### Commands  
 
 * View size of files or directories  
@@ -71,8 +79,6 @@
   * ```hostinfo``` - get host info
   * ```system_profiler``` - get details about this machine
   * ```hostname``` - get computer name
-
-
 
 ***  
 **Command Substitution**  
