@@ -1,0 +1,14 @@
+## Box Object Model
+The height /width of an element and the space around it - using border margin and padding properties. Use this to effect the positioning of a single element.
+
+## Flex Box
+How some number of sibling elements get laid out inside a parent. Use this to position multiple elements with a common parent
+#### Parent
+* Flex-Direction
+#### Children
+* alignItems, alignSelf, alignContent
+
+## Position
+How a single element gets laid out inside a parent. Use this to override Box Object Model + Flex Box
+
+All the above is demonstrated in this 
