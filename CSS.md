@@ -4,9 +4,11 @@ The height /width of an element and the space around it - using border margin an
 ## Flex Box
 How some number of sibling elements get laid out inside a parent. Use this to position multiple elements with a common parent
 #### Parent
-* flexDirection
+* ```flexDirection: 'row' || 'column' || row-reverse' || 'column-reverse'```
+* ```alignItems: 'flex-start'...```
+* ```justifyContent: 'space-between... just autocomplete and see'```
 #### Children
-* alignItems, alignSelf, alignContent
+* alignSelf
 
 ## Position
 How a single element gets laid out inside a parent. Use this to override Box Object Model + Flex Box
