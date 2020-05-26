@@ -10,5 +10,6 @@ How some number of sibling elements get laid out inside a parent. Use this to po
 
 ## Position
 How a single element gets laid out inside a parent. Use this to override Box Object Model + Flex Box
-
+* ```position: absolute``` - ignores all other siblings while following some of the flex rules.
+* ```position: relative``` - normal behavior, all siblings are considered and work in harmony korine
 All the above is demonstrated in this [react native demo](https://github.com/samuelsegal/react-native-course/blob/master/src/screens/BoxScreen.js)
