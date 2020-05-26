@@ -100,7 +100,7 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 * ```docker exec -it containerid $CMD``` - executes the command in the container, the -i cause access to go straight to STDIN of given CMD. The -t makes it pretty, so we see the processes usual terminal behavior 
 * ``` sudo npm install -g goinside```   then   ```goinside docker_container_name```  
 * ```sudo docker run -i -t ubuntu:latest /bin/bash```  
-* ```eval $(minikube docker-env) - updates docker client to use minikube environment in current terminal window.  
+* ```eval $(minikube docker-env)``` - updates docker client to use minikube environment in current terminal window.  
 * ```docker search ubuntu``` - searches docker public repo (docker-hub) for ubuntu images.  
 * ```docker images | sort -k7 -h -r``` - list images sorted by size
 
