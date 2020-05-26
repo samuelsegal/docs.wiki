@@ -20,6 +20,7 @@
     *  Front End  
             *  [[HTML5 | HTML5]]  
             *  [[ReactJS | ReactJS]]   
+            *  [[CSS | CSS]]
     *  Mobile Dev  
             *  [[Android | Android]]  
             *  [[React-Native | React-Native]]  
