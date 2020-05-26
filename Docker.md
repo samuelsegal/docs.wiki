@@ -102,7 +102,7 @@ CMD ["java","-jar","app-0.0.1-SNAPSHOT.jar"]
 * ```sudo docker run -i -t ubuntu:latest /bin/bash```  
 * ```eval $(minikube docker-env) - updates docker client to use minikube environment in current terminal window.  
 * ```docker search ubuntu``` - searches docker public repo (docker-hub) for ubuntu images.  
-
+* ```docker images | sort -k7 -h -r``` - list images sorted by size
 
 ### Push to docker hub  
 ```
