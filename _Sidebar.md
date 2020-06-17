@@ -60,6 +60,7 @@
 ***  
 
 * Platforms / Servers  
+    *  [[Digital Ocean | Digital Ocean]]
     *  [[AWS | AWS]]  
     *  [[Tomcat | Tomcat]]  
     *  [[nginx | nginx]]  
