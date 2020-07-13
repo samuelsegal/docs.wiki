@@ -1,8 +1,8 @@
 ## Networking Stack
-
+All layers come via packet with a header and body. These packets are nested in which the body is the next layers packet.
 * Packet - 5 Layers - A packet has 5 or 7 layers depending ..
   * Application - HTTP / SSH / FTP / SMTP ...
-    * In the 7 layer OSI (Open Systems Interconnection) ther are 2 layers here
+    * In the 7 layer OSI (Open Systems Interconnection) thers are 2 layers here
       * Presentation
       * Session
   * TCP - TCP/IP - creates environment for computers to communicate with one another. A TCP Packet comes with a source port, destination port, sequences number, ACK (Acknowledgement) #
