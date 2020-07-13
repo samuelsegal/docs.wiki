@@ -1,7 +1,10 @@
 ## Networking Stack
 
-* Packet - A packet has 5 layers
+* Packet - 5 Layers - A packet has 5 or 7 layers depending ..
   * Application - HTTP / SSH / FTP / SMTP ...
+    * In the 7 layer OSI (Open Systems Interconnection) ther are 2 layers here
+      * Presentation
+      * Session
   * TCP - TCP/IP - creates environment for computers to communicate with one another
     * Transport 
       * UDP (user-datagram-protocol) - Fast - may be unreliable - good for live experience no latency
