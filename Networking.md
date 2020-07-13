@@ -5,7 +5,7 @@
     * In the 7 layer OSI (Open Systems Interconnection) ther are 2 layers here
       * Presentation
       * Session
-  * TCP - TCP/IP - creates environment for computers to communicate with one another
+  * TCP - TCP/IP - creates environment for computers to communicate with one another. A TCP Packet comes with a source port, destination port, sequences number, ACK (Acknowledgement) #
     * Transport 
       * UDP (user-datagram-protocol) - Fast - may be unreliable - good for live experience no latency
         * lightweight
