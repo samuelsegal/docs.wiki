@@ -21,3 +21,6 @@ Application ► Transport (TCP | UDP) ► Network (IP) ► Data Link Layer (MAC)
     * Networking - IP 
   * Link - Wifi | ethernet connections
   * Physical - Cables
+
+### References
+* https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API
