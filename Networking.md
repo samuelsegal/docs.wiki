@@ -1,8 +1,8 @@
 ## Networking Stack
 
 * Packet - A packet has 5 layers
-  * Application
-  * Transport
-  * Networking
-  * Link
-  * Physical
+  * Application - HTTP / SSH / FTP / SMTP ...
+  * Transport - UDP | TCP - TCP/IP
+  * Networking -  IP      - TCP/IP
+  * Link - Wifi | ethernet connections
+  * Physical - Cables
