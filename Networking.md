@@ -1,5 +1,6 @@
 ## Networking Stack
-All layers come via packet with a header and body. These packets are nested in which the body is the next layers packet.
+All layers come via packet with a header and body. These packets are nested in which the body is the next layers packet.  
+Application ► Transport (TCP | UDP) ► Network (IP) ► Data Link Layer (MAC) ► Physical  
 * Packet - 5 Layers - A packet has 5 or 7 layers depending ..
   * Application - HTTP / SSH / FTP / SMTP ...
     * In the 7 layer OSI (Open Systems Interconnection) thers are 2 layers here
