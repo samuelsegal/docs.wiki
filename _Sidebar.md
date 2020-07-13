@@ -3,7 +3,7 @@
   * [[Web Page Performance Notes | Web Page Performance Notes]]  
 * [Projects](Projects)  
 * [Math](Math)  
-
+* [Networking](Networking)
 * Technologies / Languages:  
     *  [[DataStructures | DataStructures]]  
     *  [[Javascript | Javascript]]  
