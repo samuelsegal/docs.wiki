@@ -15,9 +15,9 @@ db.collection.createIndex( { <location field> : "2dsphere" } )
 
 db.createUser(
   {
-    user: 'admin',
-    pwd: 'password',
-    roles: [ { role: 'root', db: 'admin' } ]
+    user: 'sample',
+    pwd: 'some password',
+    roles: [ { role: 'userAdmin', db: 'gigety' } ]
   }
 );
 ``` 
