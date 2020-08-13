@@ -10,6 +10,17 @@ db.collection.createIndex( { <location field> : "2dsphere" } )
 ```  
 * Remove all indexes  
   db.collection.dropIndexes()  
+* Create user
+```
+
+db.createUser(
+  {
+    user: 'admin',
+    pwd: 'password',
+    roles: [ { role: 'root', db: 'admin' } ]
+  }
+);
+``` 
 
 ## Docker  
 * ```docker run -d -p 27017-27019:27017-27019 --name mongodb mongo:4.0.4```  
