@@ -79,6 +79,9 @@
   * ```hostinfo``` - get host info
   * ```system_profiler``` - get details about this machine
   * ```hostname``` - get computer name
+* Find and kill a process on specific port
+  * ```lsof -i :$PORT```
+  * ```kill -9 $PID_OF_PROCESS_FOUND_FROM_LSOF_COMMAND_ABOVE```
 
 ***  
 **Command Substitution**  
