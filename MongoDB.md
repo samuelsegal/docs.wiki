@@ -2,6 +2,8 @@
 ***  
 * Run mongo daemon as background process  
     mongod --fork --logpath /var/log/mongo/mongo.log --logappend  
+* Stop back ground process
+    pkill -f -9 "mongod --fork --logpath /var/log/mongod.log" 
 * Import csv / json files  
     mongoimport --db users --collection contacts --file contacts.json  
 * Create a geospatial index  
