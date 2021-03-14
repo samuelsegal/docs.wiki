@@ -84,7 +84,8 @@
 * Find and kill a process on specific port
   * ```lsof -i :$PORT```
   * ```kill -9 $PID_OF_PROCESS_FOUND_FROM_LSOF_COMMAND_ABOVE```
-
+* Display process info for all ports
+  * ```lsof -Pnl +M -i -cmd | grep -E "LISTEN|TCP|UDP"```
 ***  
 **Command Substitution**  
 * Use back ticks to return results of a command inside a command   
