@@ -28,6 +28,11 @@ Basically, create a temp branch, delete the original branch and rename temp bran
 I believe the following line is required if you want to simply use git pull and git push rather than git pull origin master and git push origin master. It maybe that the above command  could only be ```git push -f```. However I did not test to make sure yet.  
 * ```git push --set-upstream origin master```  
 
+***
+Adding a previously tracked file to .gitignore  
+* for a file execute ```git rm --cached file```
+* for a folder execute ```git rm -r --cached folder```
+
 ***  
 removing git cached
 *  Unstage and remove paths to your file from index recursively.  
