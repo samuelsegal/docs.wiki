@@ -10,3 +10,12 @@ destination:/app/marco
 content-length:20
 {\"message\":\"Marco!\"}
 ```
+* This message uses SEND Command which will send the message through a Request Channel.
+* The channel goes to configured broker endpoints (/topic, /queue, etc...)
+* this is handled via AnnotationMethod MessageHandler
+* Then goes to broker channel to a broker messageHandler
+To a response channel to the client as a message like so:
+```
+MESSAGE
+destination:/topic/polo
+```
