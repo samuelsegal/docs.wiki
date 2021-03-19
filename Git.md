@@ -1,6 +1,7 @@
 ### Git Notes  
 ### Git commands  
 * ```git diff HEAD  --name-only``` - lists uncommitted files  
+* ```git diff --name-status master..staging``` - diff between to branches --name-status option shows names of files that diff only rather than full diff
 * ```git status```  - displays current status  
 * ```gitk``` - git tool kit  
 * ```git rev-parse HEAD``` displays SHA for current commit.  
