@@ -11,10 +11,10 @@
 * Used to create lambdas
 * Used as method parameters we can provide behavior on the fly.
 * Predefined Functional interfaces in Java that can be used to create lambdas
-  * Predicate
-  * Consumer
-  * Function
-  * Supplier
+  * Predicate - tets something
+  * Consumer - Takes something returns nothing
+  * Function - Takes something returns something
+  * Supplier - Takes nothing Returns something 
 
 #### Lambdas
 * Invoked dynamically
