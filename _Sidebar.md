@@ -5,6 +5,7 @@
 * [Math](Math)  
 * [Networking](Networking)
 * Technologies / Languages:  
+    *  [[Functional Programming| Functional Programming]]
     *  [[DataStructures | DataStructures]]  
     *  [[Javascript | Javascript]]  
     *  [[TypeScript | TypeScript]]  
