@@ -56,6 +56,17 @@ module.exports = {
 }
 
 ```
+* add a inde.html file to root dir of project:  
+```
+<DOCTYPE html>  
+<html lang="en">  
+    <body>  
+      <h2>Hello Reactive Functionalities ;)</h2>  
+    </body>  
+</html>  
+
+```
+
 
 ### Observables:
 * Lazy Push Collections of Multiple Values ( Hollywood ) 
