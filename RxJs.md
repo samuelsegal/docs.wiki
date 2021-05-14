@@ -61,7 +61,7 @@ module.exports = {
 <DOCTYPE html>  
 <html lang="en">  
     <body>  
-      <h2>Hello Reactive Functionalities ;)</h2>  
+      <h2>Hello Reactive Functionalities 😉</h2>  
     </body>  
 </html>  
 
