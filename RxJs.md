@@ -8,14 +8,14 @@
 * Dispose:
 
 ### Hot / Cold Observables: 
-* Cold - observable creates producer
+* Cold - observable creates producer - Used if you do not want to produce data if there is no subscriber
 ```
 const cold = new Observable((observer) => {
   const producer = new Producer();
   //have observer listen to producer here
 });
 ```
-* Hot observable closes over the producer
+* Hot observable closes over the producer - Used when subscribing more than once to shared resource or when you do not want to re-create web-socket connection or repeat concurrently the same http request.
 ```
 const producer = new Producer();
 const hot = new Observable((observer) => {
