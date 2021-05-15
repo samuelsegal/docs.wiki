@@ -1,3 +1,7 @@
+Note:
+* node version = 16
+
+#
 
 * create a project directory: ```mkdir rxjs-demo```
 * change dir to project: ``` cd rxjs-demo```
@@ -66,4 +70,6 @@ module.exports = {
 </html>  
 
 ```
+References:
+* https://webpack.js.org/guides/
 
