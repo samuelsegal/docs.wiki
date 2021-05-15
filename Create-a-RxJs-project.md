@@ -11,7 +11,8 @@ Note:
   * ```npm install --save-dev babel-core babel-loader babel-preset-env```  
 * ```npm install ---save rxjs```
 * create src/ directory: ```mkdir src```
-* create index.html
+* create dist directory ```mkdir dist```
+* create dist/index.html
 * create src/index.js
 
 * modify package.json scripts section:
