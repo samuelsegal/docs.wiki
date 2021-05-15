@@ -7,6 +7,7 @@ Note:
 * change dir to project: ``` cd rxjs-sandbox```
 * ```npm init -y```
 * ```npm install webpack webpack-cli --save-dev```
+* ```npm install -D webpack-dev-server```
 * install webpack.config server and babel to serve web pages to browser: 
   * ```npm install --save-dev babel-core babel-loader babel-preset-env```  
 * ```npm install ---save rxjs```
