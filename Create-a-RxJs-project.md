@@ -7,10 +7,13 @@ Note:
 * change dir to project: ``` cd rxjs-sandbox```
 * ```npm init -y```
 * ```npm install webpack webpack-cli --save-dev```
+* install webpack.config server and babel to serve web pages to browser: 
+  * ```npm install --save-dev babel-core babel-loader babel-preset-env```  
 * ```npm install ---save rxjs```
 * create src/ directory: ```mkdir src```
 * create index.html
 * create src/index.js
+
 * modify package.json scripts section:
 ```
 "scripts": {
@@ -19,8 +22,7 @@ Note:
     "publish": "webpack && webpack serve"
   },
 ```
-* installwebpack.config server and babel to serve web pages to browser: 
-  * ```npm install --save-dev babel-core babel-loader babel-preset-env```  
+
 * create a web pack config file: ```vim webpack.config.js``` 
 ```
 const path = require('path');
