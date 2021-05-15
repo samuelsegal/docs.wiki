@@ -1,7 +1,8 @@
 ### [[Create a local project for demonstration / practice purposes| Create a RxJs project]] 
 
 ### Observables:
-* Not the data itself but an object that watches data of interest.
+* Not the data or event itself but an object that watches data or even t of interest.
+* Obseravabels subscribe, unsubscribe to this data of interest.
 * Lazy Push Collections of Multiple Values ( Hollywood Principal) 
   * Pull (non reactive): Consumer determines when to receive data from data producer
   * Push (reactive): producer determines when to send data to consumer (Hollywood Principal - Don't call us, we'll call you )
@@ -10,12 +11,13 @@
 * Execute:
 * Dispose:
 * Methods available as an observable
-  * next - executed when the date this observable is watching changes
+  * next - executed when the data or event this observable is watching changes
+  * error - If data or event emitted to next method errors, this error method is run
   * complete - 
-  * error
 
 ### Hot / Cold Observables: 
-* Cold - observable creates producer - Used if you do not want to produce data if there is no subscriber
+* Cold - observable creates producer - Used if you do not want to produce data if there is no subscriber.
+  * an Observable which will do nothing by itself. Somebody has to subscribe to it to start its execution. 
 ```
 const cold = new Observable((observer) => {
   const producer = new Producer();
