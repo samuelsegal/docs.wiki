@@ -1,6 +1,6 @@
 ### [[Create a local project for demonstration / practice purposes| Create a RxJs project]] 
 
-## A Reactive Program - A flowing Sequences of Data. 
+## A Reactive Program - Data flows, programs react. Super Fun 😉
 * a 2 way conversation with everything desired anyway preferred.  
 * device(mouse, keyboard, headphones) talks to whatever desired, and listens to whatever desired or configured or overridden with endless possibilities.
 
