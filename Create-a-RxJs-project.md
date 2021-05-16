@@ -5,8 +5,7 @@
 * ```npm init -y```
 * ```npm install webpack webpack-cli --save-dev```
 * ```npm install -D webpack-dev-server```
-* install webpack.config server and babel to serve web pages to browser: 
-  * ```npm install --save-dev babel-core babel-loader babel-preset-env```  
+* ```npm install --save-dev babel-core babel-loader babel-preset-env```  
 * ```npm install ---save rxjs```
 * create src/ directory: ```mkdir src```
 * create dist directory ```mkdir dist```
