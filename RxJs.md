@@ -3,9 +3,10 @@
 ### Streams
 * values or event emitted over time. 
 
-### Observables:
+### Observable:
+* Represents a Stream of data.
 * Not the data or event itself but an object that watches data or even t of interest.
-* Obseravabels subscribe, unsubscribe to this data of interest.
+* Observables subscribe, unsubscribe to this data of interest.
 * Lazy Push Collections of Multiple Values ( Hollywood Principal) 
   * Pull (non reactive): Consumer determines when to receive data from data producer
   * Push (reactive): producer determines when to send data to consumer (Hollywood Principal - Don't call us, we'll call you )
@@ -36,7 +37,7 @@ const hot = new Observable((observer) => {
 ```
 
 
-### Subjects - Both an observable and observer.
+### Subjects - Both an observable and observer. An observer that can emit values.
 * Subject
 * BehaviorSubject
 * ReplaySubject
