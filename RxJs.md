@@ -1,5 +1,7 @@
 ### [[Create a local project for demonstration / practice purposes| Create a RxJs project]] 
 
+## A Reactive Program - Flowing Sequences of Data  
+
 ### Streams
 * values or event emitted over time. 
 
