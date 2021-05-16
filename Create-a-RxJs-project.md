@@ -1,5 +1,5 @@
 ## Set up environment
-* note: node version is 16 as I document these steps, things seem to change often, be wary
+* NOTE: node version is 16 during documentation, things seem to change often, be wary
 * create a project directory: ```mkdir rxjs-sandbox```
 * change dir to project: ``` cd rxjs-sandbox```
 * ```npm init -y```
