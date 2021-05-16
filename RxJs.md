@@ -2,7 +2,7 @@
 
 ## A Reactive Program - A flowing Sequences of Data. 
 * a 2 way conversation with everything desired anyway preferred.  
-* device(mouse, keyboard, headphones) talks to whatever desired, as well as listens to what ever desired.
+* device(mouse, keyboard, headphones) talks to whatever desired, and listens to whatever desired or configured or overridden with endless possibilities.
 
 ### Streams
 * values or event emitted over time. 
