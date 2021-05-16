@@ -1,5 +1,8 @@
 ### [[Create a local project for demonstration / practice purposes| Create a RxJs project]] 
 
+### Streams
+* values or event emitted over time. 
+
 ### Observables:
 * Not the data or event itself but an object that watches data or even t of interest.
 * Obseravabels subscribe, unsubscribe to this data of interest.
