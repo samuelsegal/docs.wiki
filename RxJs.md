@@ -46,3 +46,11 @@ const hot = new Observable((observer) => {
 * BehaviorSubject
 * ReplaySubject
 * AsynSubject
+
+### Creation Functions
+* of - emits values
+* from - converts arrays, promises, iterables into observable
+* fromEvent - fr
+* interval / timer
+* forkJoin - useful for waiting for result of a couple http calls
+* combineLatest
