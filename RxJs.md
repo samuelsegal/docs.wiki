@@ -43,7 +43,7 @@ const hot = new Observable((observer) => {
 
 ### Subjects - Both an observable and observer. An observer that can emit values.
 * Subject
-* BehaviorSubject
+* BehaviorSubject -Subject that includes an initial value which is the latest emission. stores latest emitted value in memory, so any new subscription's regular get the latest value on subscription
 * ReplaySubject
 * AsynSubject
 
@@ -58,7 +58,7 @@ const hot = new Observable((observer) => {
 ## Operators
 
 ### Flattening Operators - create new inner subscriptions to provided observables based on next notifications from source
-* concatMap
-* switchMap
-* mergeMap
+* concatMap - will execute every inner subscription in order received. If one subscription never completes the following emission will never create a new subscription.
+* switchMap - cancels inner subscription when a new notification is emitted. good for get requests. There is always only 1 inner subscription which is from the latest emission or notification from source stream of data.
+* mergeMap - subscriptions happen concurrently from all emissions as received. No definite order. make sure each inner subscriptions complete. could cause memory leak
 * exhaustMap
