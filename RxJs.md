@@ -57,7 +57,7 @@ const hot = new Observable((observer) => {
 
 ## Operators
 
-### Flattening Operators
+### Flattening Operators - create new inner subscriptions to provided observables based on next notifications from source
 * concatMap
 * switchMap
 * mergeMap
