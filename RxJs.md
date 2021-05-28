@@ -54,3 +54,11 @@ const hot = new Observable((observer) => {
 * interval / timer
 * forkJoin - useful for waiting for result of a couple http calls
 * combineLatest
+
+## Operators
+
+### Flattening Operators
+* concatMap
+* switchMap
+* mergeMap
+* exhaustMap
