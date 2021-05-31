@@ -7,7 +7,8 @@
 * Technologies / Languages:  
     *  [[Java | Java]]
     *  [[Functional Programming| Functional Programming]]
-    * [[RxJs | RxJs]]
+    *  [[RxJs | RxJs]]
+    *  [[RXJava | RXJava]]
     *  [[DataStructures | DataStructures]]  
     *  [[Javascript | Javascript]]  
     *  [[TypeScript | TypeScript]]  
