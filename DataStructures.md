@@ -8,6 +8,9 @@
 * Exponential Time: O(bn), b > 1
 * FactorialTime: O(n!)
 
+# Examples: 
+ᗇᗇᗇ  https://github.com/samuelsegal/docs/tree/master/typescript/dataStructures
+
 # Linked List  
 An object that contains a head node. Each node itself contains a data property and a pointer to the next node. When inspecting individual nodes it is common to have 2 pointers. Both pointing at the head node. Then one will move in front of the other at some interval until there is no 'Next' node
 ### A super simple example: 
