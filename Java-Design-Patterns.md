@@ -1,4 +1,4 @@
-## SOLID 
+## SOLID Design Principles
 * Single Responsibility Principal
 * Open / Closed Principal
 * Liskov Substitution Principal
