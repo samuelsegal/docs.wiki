@@ -24,6 +24,7 @@
     *  Front End  
             *  [[HTML5 | HTML5]]  
             *  [[ReactJS | ReactJS]]   
+            *  [[Angular | Angular]]  
             *  [[CSS | CSS]]
     *  Mobile Dev  
             *  [[Android | Android]]  
