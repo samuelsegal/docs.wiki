@@ -16,3 +16,5 @@ ctl u - Move back (up) 1/2 screen
   * ```:argdo sp``` - Horizontal split.  
   * ```:argdo tabe``` - Tabs.  
 * ```G``` - Move cursor to last line of file  
+* ```:10,304w >> file.scss``` copies lines 10 - 304 of current file to file.scss  
+ 
