@@ -9,4 +9,4 @@
 
 
 ## References: 
-* An amazing course to learn best practices - https://github.com/angular-university/reactive-angular-course
+💥 An amazing course to learn best practices - https://github.com/angular-university/reactive-angular-course
