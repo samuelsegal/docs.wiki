@@ -8,5 +8,5 @@
 * transforms the data to how we prefer to feed it to presentational components
 
 
-* References: 
+## References: 
 * An amazing course to learn best practices - https://github.com/angular-university/reactive-angular-course
