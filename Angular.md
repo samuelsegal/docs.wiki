@@ -18,7 +18,7 @@ Sometimes it is ok to mix smart and presentational in the same component
 
 
 ## NgRx 
-* Why use it?: https://ngrx.io/guide/store/why  
+* When should we use it?: https://ngrx.io/guide/store/why  
 
 ## References: 
 💥 An amazing course to learn best practices - https://github.com/angular-university/reactive-angular-course
