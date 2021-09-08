@@ -1,5 +1,9 @@
 # Notes on Angular
+## Modules
+* Lazy Loaded module using routes loadChildren() in routes configuration
+* Eager loaded module using RouterModule.forChild() in the specified module imports decoration  
 
+## Components
 ### Presentational Components
 * Only presents data fed to it via @Input
 
