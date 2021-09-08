@@ -16,5 +16,9 @@ Sometimes it is ok to mix smart and presentational in the same component
 ### Stateless Observable Services
 * Not much to say, I think the idea is evident, I suppose the only at this point of learning is the idea of returning observables to the smart component in which we transform the observable in which the async directive is the subscriber in the HTML template. Very nice.
 
+
+## NgRx 
+* Why use it?: https://ngrx.io/guide/store/why  
+
 ## References: 
 💥 An amazing course to learn best practices - https://github.com/angular-university/reactive-angular-course
