@@ -1,4 +1,7 @@
 ## Set up environment
+
+## Note: Below steps are missing required steps from https://webpack.js.org/guides/output-management/#preparation  
+
 * NOTE: node version is 16 during documentation, things seem to change often, be wary
 * create a project directory: ```mkdir rxjs-sandbox```
 * change dir to project: ``` cd rxjs-sandbox```
