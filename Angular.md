@@ -19,6 +19,8 @@ Sometimes it is ok to mix smart and presentational in the same component
 ### Stateless Observable Services
 * Not much to say, I think the idea is evident, I suppose the only at this point of learning is the idea of returning observables to the smart component in which we transform the observable in which the async directive is the subscriber in the HTML template. Very nice.
 
+### Content Projection
+* <ng-content></ng-content> displays content from insde you directive open / close tag
 
 ## NgRx 
 * When should we use it?: https://ngrx.io/guide/store/why  
