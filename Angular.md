@@ -21,7 +21,7 @@ Sometimes it is ok to mix smart and presentational in the same component
 
 ### Content Projection
 * <ng-content></ng-content> displays content from inside you directive open / close tag
-* use select=".classname" attribute to only project select elements
+* use select=".classname || component || htmlElement" attribute to only project select elements
 
 ## NgRx 
 * When should we use it?: https://ngrx.io/guide/store/why  
