@@ -13,6 +13,9 @@
 
 Sometimes it is ok to mix smart and presentational in the same component
 
+### @ViewChild & @ViewChildren
+* get a reference to directives or native elements or QueryList<Component> from the components template only, not from parent or children components.
+
 ### Stateless Observable Services
 * Not much to say, I think the idea is evident, I suppose the only at this point of learning is the idea of returning observables to the smart component in which we transform the observable in which the async directive is the subscriber in the HTML template. Very nice.
 
