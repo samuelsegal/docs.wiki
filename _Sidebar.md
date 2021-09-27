@@ -17,6 +17,7 @@
     *  [[Regex | Regex]]  
     *  Spring  
             *  [[Spring-boot | spring-boot]]  
+            *  [[spring-cloud | spring-cloud]]
     *  Data   
             *  [[MongoDB | MongoDB]]  
             *  [[MySQL | MySQL]]  
