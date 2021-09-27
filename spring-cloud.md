@@ -1,4 +1,4 @@
-## Customizing micro-service name eureka will discover
+## Customizing micro-service name for eureka via cmd line
 ### application.properties
 ```
 server.port=${PORT:0}
