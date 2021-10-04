@@ -19,6 +19,7 @@
             *  [[Spring-boot | spring-boot]]  
             *  [[spring-cloud | spring-cloud]]    
             *  [[spring-cloud-bus | spring-cloud-bus]]  
+            *  [[spring-cloud-config | spring-cloud-config]]  
     *  Data   
             *  [[MongoDB | MongoDB]]  
             *  [[MySQL | MySQL]]  
