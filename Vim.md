@@ -9,6 +9,7 @@ ctl u - Move back (up) 1/2 screen
 ```  
 
 ## Random commands for common desire   
+* ```:%s/search_string/replacement_string/g``` - Global search & replace  
 * ```gg dG``` - Delete all lines in a file. gg brings you to first line, dG deletes to the last line.  
 * ```:1,$d``` - Delete all lines in a file.  
 * ```vim *.java``` -> ```:next``` OR shorthand version ```:n``` - vim *.java opens all the java files in a directory, :next or the shorthand version :n opens the next file sequentially.  
